@@ -161,7 +161,7 @@ $$
                     \bigl(\dot x^b+N^b\bigr)}\,dt ,
 $$
 
-where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it does change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box below). 
+where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it can indeed change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box below). 
 
 <details class="points-details" id="points">
 <summary>What identifies the endpoints?</summary>
