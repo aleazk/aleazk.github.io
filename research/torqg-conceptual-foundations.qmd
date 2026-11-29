@@ -161,7 +161,29 @@ $$
                     \bigl(\dot x^b+N^b\bigr)}\,dt ,
 $$
 
-where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system, while lapse and shift are not. Suppose we could already construct a quantum spatial metric $q_{ab}$ on every slice. The difficulty is visible even for an observer moving normally to the slices: then $\dot x^a=-N^a$, the entire spatial term drops out, and
+where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it does change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box below). 
+
+<details class="points-details" id="points">
+<summary>What identifies the endpoints?</summary>
+
+A clock experiment involves two questions. What tells the observer to start and stop the clock? How much proper time elapses between those events? Reference matter fields can help answer the first question. The conditions that identify the events can also come from the gravitational geometry itself.
+
+Consider a comoving observer in an expanding, spatially flat dust universe with zero cosmological constant. How much proper time elapses from the Big Bang limit until the observer first encounters a prescribed scalar curvature $R_1>0$? The observer's worldline intersects the level surface $R=R_1$ in a single event. The past limit also has a geometric specification: start at an earlier crossing $R=R_0$ and let $R_0$ tend to infinity. In this solution $R(\tau)=4/(3\tau^2)$, so
+
+$$
+\Delta\tau_{\mathrm{BB}\to R_1}
+=\lim_{R_0\to\infty}
+\left(\frac{2}{\sqrt{3R_1}}-\frac{2}{\sqrt{3R_0}}\right)
+=\frac{2}{\sqrt{3R_1}}.
+$$
+
+Gaussian coordinates let us use this proper age as the coordinate of the final event. Its physical content is the predicted relation between elapsed time and curvature. Dust supplies the cosmological source and defines the comoving flow. No additional matter field is needed to serve as a clock.
+
+In Tor.QG the spectral geometry assigns a duration to a specified transition between specified states. To ask for the time between two physically identifiable events on a history, one must also specify the observer's causal path and what distinguishes its endpoints. Integer sheet labels alone leave that question open. A condition on the geometric history, or a coincidence with matter when matter is present, can identify the interval. One can equally well reverse the question and ask what geometry the observer encounters after a given accumulated duration.
+
+</details>
+
+Suppose we could already construct a quantum spatial metric $q_{ab}$ on every slice. The difficulty is visible even for an observer moving normally to the slices: then $\dot x^a=-N^a$, the entire spatial term drops out, and
 
 $$
 \Delta\tau_\perp=\int_{t_1}^{t_2}N\,dt.
@@ -170,6 +192,8 @@ $$
 Prescribing a classical lapse between fixed coordinate endpoints now supplies the whole answer. None of the quantum spatial geometry enters it.
 
 It is tempting to dismiss the lapse here as “pure gauge.” Its value does depend on the coordinates, but specifying it is essential to building the full **spacetime** metric from the spatial metrics and shift. It gives the proper separation of neighboring slices along their normal. Even in Gaussian normal coordinates, putting $N=1$ is still a **classical prescription for the metric in the timelike direction**. The Poisson-bracket analysis points to precisely the issue that survives this simplification: observables associated with successive timelike segments already have a nonzero classical bracket whose leading term depends on their duration. In Tor.QG the corresponding timelike generators therefore have a noncommutative algebra. Equipping that algebra with a metric and extracting the duration of the transition is the quantum problem. The classical choice $N=1$ supplies no construction of that metric.
+
+On the other hand, lapse and shift are indeed pure gauge in a sense in the ADM hamiltonian formulation of GR. In this framework, on the spatial slice at $t=0$ one specifies the pair $(q_{ab}, K_{ab})$ as a phase space point (must solve the constraints), which are the induced spatial metric and the extrinsic curvature, respectively. But to obtain a unique (in a suitable defined way) full spacetime solution, one needs to specify the lapse and shift, only after that one can solve the equations. But, given one fixing, varying the initial datum over phase space exhausts all the solutions, i.e., a different fixing gives the same full family of solutions, thus showing that lapse and shift are indeed just pure gauge associated to the liberty, for a given metric, to slice spacetime in different ways. Yet, as we saw, one can make this choice or fixing trivial by choosing $N=1$ and the proper time, a true property of the geometry, should not change. What happens is that, in the relational prescription, the other metric quantities we use to also mark those same endpoints will change value as we change the solution; thus, event if the proper time value elapased is, e.g., $\Delta\tau=1$ for this curve, the other changing values at the endpoints of the other properties on this interval allow to separate different solutions.
 
 In addition, note that in the angular momentum or area case, we already had the quantization of other variables which we could use to get these other functions from them. In the Poisson brackets for GR, instead, we already need a basic metric quantity, proper time, to express the commutation relations that could eventually lead to the quantization of that very same metric. This also happens in the Lie algebra approach to angular momentum, but since the commutation relations form a Lie algebra, by finding representatios and taking advantage of Lie group-theoretic properties we can quantize at the same time all the three angular momentum components. In the case of GR, there is no obvious Lie algebra one could exploit in this manner; in fact, it's known that, in standard canonical variables, the commutation relations explicitly do not form a Lie algebra, since the would-be structure constants are not actually phase space constant functionals.
 
@@ -444,7 +468,7 @@ $$
 
 The derivative bound limits how much any admissible function can change between the endpoints. Accumulated proper time itself, $f(t)=\int_{t_1}^{t}N(u)\,du$, attains that bound. Relabeling the segment changes the lapse, the coordinate derivative and the endpoint labels together. The largest admissible difference stays the same.
 
-This is the sense in which spectral distance has *already performed the integration*. For the positive one-dimensional metric $N(t)^2dt^2$, the classical Dirac operator gives $\lVert[D,f]\rVert=\sup_t |f'(t)|/N(t)$. Its unit commutator bound contains exactly the metric information that appears as the lapse in the integral. On the glued transition, $\lVert[\widetilde D_\Theta,a]\rVert\leq1$ plays the corresponding role. In the distinguished normal transition with trivial holonomy, the resulting metric separation is read as elapsed proper time. Its calculation requires no independent choice of lapse. The bridge supplies the further property required by the gravitational bracket: the bound itself is sensitive to the cross phase.
+In this sense, the spectral distance has *already performed the integration*. For the positive one-dimensional metric $N(t)^2dt^2$, the classical Dirac operator gives $\lVert[D,f]\rVert=\sup_t |f'(t)|/N(t)$. Its unit commutator bound contains exactly the metric information that appears as the lapse in the integral. On the glued transition, $\lVert[\widetilde D_\Theta,a]\rVert\leq1$ plays the corresponding role. In the distinguished normal transition with trivial holonomy, the resulting metric separation is read as elapsed proper time. Its calculation requires no independent choice of lapse. The bridge supplies the further property required by the gravitational bracket: the bound itself is sensitive to the cross phase.
 
 For the first mode, the construction gives explicit bounds of the form
 
@@ -529,23 +553,6 @@ This two-way consistency is the central conceptual point.
 The duration is not physical merely because NCG can define a distance.
 
 It is physical in the Tor.QG construction because the distance occupies the same structural role that the metric duration occupied in the classical gravitational Poisson problem that motivated the quantization.
-
-### What identifies the endpoints?
-
-A clock experiment involves two questions. What tells the observer to start and stop the clock? How much proper time elapses between those events? Reference matter fields can help answer the first question. The conditions that identify the events can also come from the gravitational geometry itself.
-
-Consider a comoving observer in an expanding, spatially flat dust universe with zero cosmological constant. How much proper time elapses from the Big Bang limit until the observer first encounters a prescribed scalar curvature $R_1>0$? The observer's worldline intersects the level surface $R=R_1$ in a single event. The past limit also has a geometric specification: start at an earlier crossing $R=R_0$ and let $R_0$ tend to infinity. In this solution $R(\tau)=4/(3\tau^2)$, so
-
-$$
-\Delta\tau_{\mathrm{BB}\to R_1}
-=\lim_{R_0\to\infty}
-\left(\frac{2}{\sqrt{3R_1}}-\frac{2}{\sqrt{3R_0}}\right)
-=\frac{2}{\sqrt{3R_1}}.
-$$
-
-Gaussian coordinates let us use this proper age as the coordinate of the final event. Its physical content is the predicted relation between elapsed time and curvature. Dust supplies the cosmological source and defines the comoving flow. No additional matter field is needed to serve as a clock.
-
-In Tor.QG the spectral geometry assigns a duration to a specified transition between specified states. To ask for the time between two physically identifiable events on a history, one must also specify the observer's causal path and what distinguishes its endpoints. Integer sheet labels alone leave that question open. A condition on the geometric history, or a coincidence with matter when matter is present, can identify the interval. One can equally well reverse the question and ask what geometry the observer encounters after a given accumulated duration.
 
 ## 10. This is not ordinary background dependence
 
