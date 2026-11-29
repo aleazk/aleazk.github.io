@@ -161,7 +161,7 @@ $$
                     \bigl(\dot x^b+N^b\bigr)}\,dt ,
 $$
 
-where $N$ is the lapse and $N^a$ the shift. Suppose we could already construct a quantum spatial metric $q_{ab}$ on every slice. The difficulty is visible even for an observer moving normally to the slices: then $\dot x^a=-N^a$, the entire spatial term drops out, and
+where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system, while lapse and shift are not. Suppose we could already construct a quantum spatial metric $q_{ab}$ on every slice. The difficulty is visible even for an observer moving normally to the slices: then $\dot x^a=-N^a$, the entire spatial term drops out, and
 
 $$
 \Delta\tau_\perp=\int_{t_1}^{t_2}N\,dt.
