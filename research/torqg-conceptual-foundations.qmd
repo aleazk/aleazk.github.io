@@ -1116,11 +1116,13 @@ The torus is the algebraic language in which the quantized relations close. The 
 
 ### Black-hole energy from the Tor.QG sheet action
 
-In the Gaussian, non-accelerated description, the $1+1$-dimensional Euclidean Yang–Mills action has the schematic form
+The most fundamental new insight is the appearance of an intrinsic and purely geometric form/notion of energy in each of the micro-spacetimes with the following peculiar, yet crucial, property. Being nc spaces equipped with a quantum version of Riemannian metric, one can calculate on them geometric notions such as the nc areas and distances. On them, using the nc distance along a causal direction defined by the causal graph, one can establish a local notion of quantum duration. The key aspect is that the same mechanism that establishes this implies by the same token the existence of an intrinsic energy conjugate to this notion of time whose spatial density is given by the duration value $t$ itself:
 
 $$
 \frac14 S_G=(\ell\times t)\times t.
 $$
+
+(In the Gaussian, non-accelerated description, this is obtained from $1+1$-dimensional nc Euclidean Yang–Mills action in out scheme; while both of these values, $\ell$ and $t$, are ultimately given by real numbers, their origin and behavior is completely different than that of the classical analogous quantities, so extra care must be taken before appliying to them any intuition from the classical framework.)
 
 Thus the quantity conjugate to the Gaussian time $t$ is
 
