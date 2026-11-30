@@ -6,6 +6,7 @@ toc: true
 toc-depth: 2
 number-sections: false
 page-layout: article
+css: ../assets/ai-explorer.css?v=logic-vae-20261117
 ---
 
 [← Mathematical Physics](mathematical-physics.qmd)
@@ -1113,65 +1114,227 @@ The torus is the algebraic language in which the quantized relations close. The 
 
 ## A glimpse of the physics
 
-The construction above is not intended to remain purely kinematical. One of its first applications appears in black-hole thermodynamics.
+### Black-hole energy from the Tor.QG sheet action
 
-Because a Tor.QG transition carries an intrinsic quantum duration, its noncommutative geometric action also defines an intrinsic quantity conjugate to that time. Passing from the local inertial description to the accelerated time flow appropriate near a horizon leads, after the corresponding geometric normalization, to the familiar local horizon energy
-
-$$
-E_{\rm hor}
-=
-\frac{\kappa A}{8\pi}.
-$$
-
-What is unusual is its origin. In Tor.QG this expression is not introduced by first taking the classical horizon energy and then replacing its area by a quantum area operator. It descends from the microscopic quantum spacetime construction itself.
-
-The same framework also gives two independent estimates of a smallest allowed microscopic duration: one from the spectral geometry of the glued causal transition and another from the effective transition dynamics together with probability normalization. Their values are close,
+In the Gaussian, non-accelerated description, the $1+1$-dimensional Euclidean Yang–Mills action has the schematic form
 
 $$
-\tau_{\rm kin}\simeq0.331,
+\frac14 S_G=(\ell\times t)\times t.
+$$
+
+Thus the quantity conjugate to the Gaussian time $t$ is
+
+$$
+E_G=\ell\,t.
+$$
+
+This is the microscopic Tor.QG statement that the $1+1$-dimensional sheet area $A_G=\ell\,t$ is already an energy-like quantity.
+
+We now pass to an accelerated, or Rindler-like, time variable. Let $V$ denote the Gaussian time variable from which the accelerated time is obtained. Writing $\Xi(V)=\ln(V/V_{\rm ref})$, the accelerated time is
+
+$$
+v=\frac{1}{\kappa}\Xi(V).
+$$
+
+The accelerated action must again be written as an energy–time product,
+
+$$
+\frac14 S_{\rm acc}
+=\ell\,\kappa\,\Xi(V)\,v
+=\ell\,\Xi(V)^2,
+$$
+
+so that $E_{\rm acc}=\ell\,\kappa\,\Xi(V)$. This form is fixed by invariance of the action under constant rescalings of the accelerated-time coordinate. For a local horizon observer at proper distance $d$, the acceleration entering the local horizon energy is $\bar\kappa=\kappa_\infty/\|\chi\|\simeq 1/d$. We write it as $\kappa$ below and use Planck units unless the resolution factors are displayed explicitly.
+
+For a horizon puncture with elementary area label
+
+$$
+a_j=\sqrt{j(j+1)},
+$$
+
+the Tor.QG accelerated energy takes the form
+
+$$
+E_{\mathrm{BH}}^{(j)}=a_j\,\kappa\,\ln V_0.
+$$
+
+The logarithmic coefficient is fixed by the minimum accelerated-time sector. We write $\gamma_{\mathrm{eff}}:=\ln V_0$, with the origin-regularized version given below. Thus the energy may be written as
+
+$$
+E_{\mathrm{BH}}^{(j)}=a_j\,\kappa\,\gamma_{\mathrm{eff}}.
+$$
+
+The physical Lie-bridge area is $A_j^{\mathrm{Tor.QG}}=8\pi\ell_P^2a_j$. The physical energy comes from the normalized Euclidean action $\frac{1}{8\pi}(\frac14 S_G)$, so the factor $8\pi$ in the physical area cancels in the puncture energy. The factor $\kappa$ remains in this expression. The local horizon energy is obtained from the integration over the two-dimensional spatial area, without an additional radial integration.
+
+### Matching the energy of the horizon annulus
+
+At macroscopic resolution, a thin annulus around the horizon, whose area is $A_H$, has the spatial three-volume $\ell_P A_H$, and its four-volume over a Planck-time interval is
+
+$$
+\mathcal V_{\mathrm{ann,mac}}^{(4)}=A_H\ell_P t_P.
+$$
+
+The macroscopic description does not resolve the actual microscopic radial lengths or accelerated durations. Each unresolved radial and temporal factor is represented by the Planck resolution unit, $\ell_P$ or $t_P$, respectively, both equal to $1$ in Planck units. It is therefore the macroscopic area $A_H$ that multiplies these two unit resolution factors.
+
+On the Tor.QG side, the four-dimensional geometric energy contains the transverse Lie-bridge factor $8\pi a_{j_p}$ and an additional radial length $\ell_{\min}^{\mathrm{Tor.QG}}\neq 1\,\ell_P$ for each puncture $p=1,\ldots,N$. In the local Rindler normalization the corresponding acceleration is the inverse proper radial distance,
+
+$$
+\kappa_{\mathrm R}
+=\frac{\ell_P}{\ell_{\min}^{\mathrm{Tor.QG}}},
 \qquad
-\tau_{\rm dyn}\simeq0.300.
+\kappa_{\mathrm{R,mac}}=\frac{\ell_P}{\ell_P},
+\qquad
+\ell_{\min}^{\mathrm{Tor.QG}}\kappa_{\mathrm R}=\ell_P.
 $$
 
-Using their mean microscopic scale in the accelerated-time relation produces
+The microscopic accelerated duration retains its actual Tor.QG value, which is non-unit due to the factor $\gamma_{\mathrm{eff}}$ in it. Suppressing the fixed conversion factors needed to express a geometric four-volume and its corresponding geometric energy–time quantity in common units, the four-dimensional energy matching for a fixed horizon macrostate is thus
 
 $$
-\gamma_{\rm eff}
-=
-\ln(1+\bar\tau_{\min})
-\simeq0.274,
+\begin{aligned}
+E_{\mathrm{ann,mac,acc}}^{(4)}
+&=A_H\,\ell_P\kappa_{\mathrm{R,mac}}\,t_P\\[2pt]
+&=\sum_{p=1}^{N}
+\underbrace{8\pi\ell_P^2\sqrt{j_p(j_p+1)}}_{A_{j_p}^{\mathrm{Tor.QG}}}\,
+\ell_{\min}^{\mathrm{Tor.QG}}\kappa_{\mathrm R}\,
+\gamma_{\mathrm{eff}}\,t_P .
+\end{aligned}
 $$
 
-numerically close to the value of the Immirzi parameter that appears in the standard loop-quantum-gravity black-hole entropy calculation.
-
-Tor.QG therefore suggests a different interpretation of that number: rather than being merely an otherwise free quantization normalization fixed by black-hole entropy, it may encode the accelerated image of a fundamental quantum time gap.
-
-The subsequent black-hole entropy calculation uses the familiar horizon-state counting machinery and recovers the standard leading relation
+The radial factor in the four-dimensional microscopic energy cancels the inverse radial length supplied by the Rindler acceleration. Substituting the two radial products gives
 
 $$
-S_{\rm BH}=\frac{A_H}{4}+\cdots .
+A_H\,\ell_P t_P
+=\sum_{p=1}^{N}A_{j_p}^{\mathrm{Tor.QG}}\,
+\ell_P\,\gamma_{\mathrm{eff}}\,t_P.
 $$
 
-The claim is therefore not that Tor.QG invents a new entropy-counting argument. The new element lies earlier in the chain: the microscopic theory supplies an independent geometric origin for the horizon energy and for the normalization entering the counting.
-
-This is one example of the general strategy of the programme:
+The remaining non-unit microscopic factor is $\gamma_{\mathrm{eff}}$, coming from the minimum accelerated duration. Consequently,
 
 $$
-\boxed{
-\begin{gathered}
-\text{microscopic quantum spacetime structure}
-\longrightarrow
-\text{intrinsic time and energy}
-\\
-\longrightarrow
-\text{statistical mechanics}
-\longrightarrow
-\text{macroscopic gravitational physics}.
-\end{gathered}
-}
+A_H
+=\gamma_{\mathrm{eff}}\sum_{p=1}^{N}A_{j_p}^{\mathrm{Tor.QG}}
+=\sum_{p=1}^{N}
+\underbrace{8\pi\gamma_{\mathrm{eff}}\ell_P^2
+\sqrt{j_p(j_p+1)}}_{A_{j_p}^{\mathrm{LQG}}}.
 $$
 
-The companion applications work explores the same route much further, including radiation-dominated cosmology, a near-critical geometric mechanism for inflation, and the interior of evaporating black holes.
+Thus $\gamma_{\mathrm{eff}}$ is the dimensionless remnant of the non-unit minimum microscopic duration, while changes in $A_H$ remain tied to changes of the microscopic spatial factor because the time factor is fixed. Notice also the difference between the two geometric integrations. The radial factor occurs in the four-dimensional comparison and cancels $\kappa_{\mathrm R}$ there. It is absent from the spatial horizon-area integration defining the energy for the local First Law. Consequently, the latter retains its explicit acceleration dependence. For a fixed horizon microstate, in Planck units,
+
+$$
+E_{\mathrm{BH}}
+=\sum_{p=1}^{N}E_{\mathrm{BH}}^{(j_p)}
+=\kappa\gamma_{\mathrm{eff}}\sum_{p=1}^{N}a_{j_p}
+=\frac{\kappa}{8\pi}A_H.
+$$
+
+No sum over all possible spin values is being performed at this stage. The later entropy calculation instead counts the admissible assignments of the finite set of puncture labels.
+
+This is precisely the *quantum* energy form used in the Frodden–Ghosh–Perez local horizon framework. In Tor.QG it is the horizon specialization of the microscopic fact that sheet area is already a *quantum* energy-like quantum of time and space. This gives the horizon energy a microscopic origin without requiring the classical expression to hold first.
+
+### The minimum duration and the entropy count
+
+There are two independent Tor.QG estimates for the minimum quantum duration. The transition-glued construction gives the kinematical value $V_{\mathrm{kin}}\simeq0.331$, while the effective dissipative dynamics and Markov normalization give the dynamical value $V_{\mathrm{dyn}}\simeq0.300$. Since the first estimate is mainly kinematical and the second mainly dynamical, and since they push the value slightly in opposite directions, we take the symmetric averaged estimate
+
+$$
+\bar V_{\min}
+=\frac{V_{\mathrm{kin}}+V_{\mathrm{dyn}}}{2}
+=\frac{0.331+0.300}{2}
+\simeq0.3155.
+$$
+
+With the origin-regularized accelerated logarithm, the corresponding effective Immirzi parameter is then
+
+$$
+\gamma_{\mathrm{eff}}
+=\ln(1+\bar V_{\min})
+\simeq\ln(1.3155)
+\simeq0.274.
+$$
+
+This is remarkably close to the standard black-hole entropy value of the Immirzi parameter. In this reading, the value is the logarithmic image of the minimum Tor.QG quantum duration after combining its kinematical and dynamical determinations.
+
+In the standard LQG derivations of the black-hole entropy formula, there is an additional input besides the quantized area spectrum, the so-called “magnetic constraint” on the allowed spectrum values that should be considered in the counting problem. In Tor.QG the microscopic degrees of freedom relevant for the black-hole state counting belong to the finite Lie-bridge sector. The microscopic horizon section is closed and carries no uncompensated internal $SU(2)$ source. Gauge invariance requires its oriented Lie-bridge fluxes to carry no net internal charge.
+
+The spins carried by the Lie bridges must therefore combine to total spin zero. The familiar magnetic constraint expresses one component of this requirement along a chosen internal direction. At a given macroscopic horizon area, the entropy count includes each independent way the spins can combine to zero, summed over the puncture assignments whose total area lies within a narrow interval around that value.
+
+The subsequent derivation is the usual LQG one in the Frodden–Ghosh–Perez local quantum horizon version. We borrow it. In that counting, the numerical counting coefficient and the Immirzi-like normalization compensate in the leading entropy, giving, to the accuracy of the Tor.QG estimate,
+
+$$
+S_{\mathrm{BH}}=\frac{A_H}{4}+\cdots
+$$
+
+in Planck units. What Tor.QG supplies is the origin of the quantum horizon energy entering the calculation and an independent estimate of the normalization required by the counting.
+
+### Process version of the local First Law from the Tor.QG dynamics’ activation probabilities
+
+Finally, we show how the coarse local First Law can actually be simply derived from the activation probabilities that define the micro-dynamics in our theory. Recall that the transition probability is given by
+
+$$
+P_j=1-\exp\left(-\frac{1}{u(j)}\right),
+$$
+
+where $u(j)$ is the full energetic content as obtained from the generalized Tor.QG YM Euclidean action. The particular way in which the notion of time duration arises in this theory forces the appearance of an extra factor, given by the time duration itself $t$ (seen as energy density), that multiplies all the matter terms. In the simplest case (spatial $2$D),
+
+$$
+S=S_{geo}+S_{matt.}=(a\,t)\,t+(a\,\sigma_E\,t)\,t,
+$$
+
+where $a$ is the spatial area as considered in our theory (given by a sum of quantized values $a_j=\sqrt{j(j+1)}$, i.e., without the $8\pi\gamma$ factor used in LQG) and $\sigma_E$ the surface area energy density of matter. In the dynamical law, the common single $t$ integration in the action is canceled by the $t$ in the full transition probability formula
+
+$$
+P_j=1-\exp\left(-\frac{t}{u(j)\,t}\right),
+$$
+
+hence
+
+$$
+u=(a\,t)+(a\,\sigma_E\,t).
+$$
+
+Now, as in the horizon-energy calculation, we need to pass to the accelerated energy for the case of the black hole. In the null time $v$, the accelerated action is
+
+$$
+S^{acc.}=S_{geo}^{acc.}+S_{matt.}^{acc.}
+=(a\,\kappa\,\ln V)\,v+(a\,\sigma_E^{acc.}\,\ln V)\,v,
+$$
+
+a form determined by invariance under reparameterization, by a constant multiplicative scaling, of the accelerated time $v$ (note that $\kappa$ does not appear in the matter term because the accelerated energy density $\sigma_E^{acc.}$ is already the correct conjugate energy quantity to the accelerated time, i.e., upon reparameterization, its acquired multiplicative constant cancels out with the one from the $\kappa$ in $v=\frac{1}{\kappa}\ln V$). Thus, the common time cancels with the one in the accelerated probability formula, and then the accelerated energy is
+
+$$
+u^{acc.}=(a\,\kappa\,\ln V)+(a\,\sigma_E^{acc.}\,\ln V).
+$$
+
+As in the calculation of the puncture energy, we particularize $V$ to the shortest possible time, and write its logarithmic term in the energy above as $\gamma_{\mathrm{eff}}$, which agrees with the LQG Immirzi parameter value to the precision displayed ($0.274$). Thus
+
+$$
+u^{acc.}
+=(a\,\kappa\,\gamma_{\mathrm{eff}})+(a\,\gamma_{\mathrm{eff}}\,\sigma_E^{acc.})
+=\frac{\kappa}{8\pi}A+A\,\sigma_{E,phy}^{acc.},
+$$
+
+where $A=8\pi\gamma_{\mathrm{eff}}a$, and, if $E=A\,\sigma_{E,phy}^{acc.}$,
+
+$$
+u^{acc.}=\frac{\kappa}{8\pi}A+E.
+$$
+
+Now, to maximize probability, then $u^{acc.}$ must be equal to its minimum allowed value, $u^{acc.}=u_{min}$. Thus, suppose we start with area $A_{\rm i}$ and matter energy $E_{\rm i}$, and then we end with $A_{\rm f}>A_{\rm i}$ and $E_{\rm f}=0<E_{\rm i}$, since the matter energy entered the black hole. Because we want both states each to have maximum probability, then
+
+$$
+\frac{\kappa}{8\pi}A_{\rm i}+E_{\rm i}
+=u_{min}
+=\frac{\kappa}{8\pi}A_{\rm f}+0
+\quad\Longrightarrow\quad
+\delta E=\frac{\kappa}{8\pi}\delta A,
+$$
+
+which is, after coarse graining, precisely the dynamical/“process version” of the local First Law, which corresponds indeed to the conservation of the total energy, given our initial purely state/static interpretation of the geometric energy term, which the process version only infers indirectly via the derivation of the First Law from the macroscopic EFE.
+
+**Normalization of the matter energy.** As with the black hole energy, $E_{\mathrm{BH}}=8\pi E_{\mathrm{BH,phy}}$, the coarse matter density appearing in the EFE, $G_{00}=8\pi\,T_{00}=8\pi\,\rho$, must be multiplied by $8\pi$ if it is to be summed to the geometric form of the energy, that is, $\sigma_E^{acc.}=8\pi\sigma_{E,phy}^{acc.}$. Indeed, as the microscopic block-metric computation shows, the energies given by these geometric YM actions come in effect from an Einstein-tensor-type quantity $G^{\Phi}_{ab}$.
+
+**Area entering the matter density.** After the counting argument is applied, the area here will be the total macroscopic horizon area, which means that $\sigma_{E,phy}^{acc.}$ is a matter density with respect to the macro area (thus, it is more like a mesoscopic quantity). This justifies why in its microscopic spatial integration we did not include another copy of the micro area, which appears in the purely intrinsic geometric energy term. The microscopic spatial integration for the matter density must then be taken as $1\times\ell^2_P$, the unresolved scale from the macroscopic viewpoint. The same reasoning was used for the time factor when matching the microscopic and macroscopic energies of the horizon annulus.
+
+[Tor.QG II — Applications](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing)
 
 ## Further reading
 
