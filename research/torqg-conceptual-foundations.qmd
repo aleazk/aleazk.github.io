@@ -1122,7 +1122,7 @@ $$
 \frac14 S_G=(\ell\times t)\times t.
 $$
 
-(In the Gaussian, non-accelerated description, this is obtained from $1+1$-dimensional nc Euclidean Yang–Mills action in out scheme; while both of these values, $\ell$ and $t$, are ultimately given by real numbers, their origin and behavior is completely different than that of the classical analogous quantities, so extra care must be taken before appliying to them any intuition from the classical framework.)
+(In the Gaussian, non-accelerated description, this is obtained from a $1+1$-dimensional nc Euclidean Yang–Mills action in our scheme; while both of these values, $\ell$ and $t$, are ultimately given by real numbers, their origin and behavior is completely different than that of the classical analogous quantities, so extra care must be taken before appliying to them any intuition from the classical framework.)
 
 Thus the quantity conjugate to the Gaussian time $t$ is
 
