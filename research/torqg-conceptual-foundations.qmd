@@ -163,7 +163,7 @@ $$
 
 where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it can indeed change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box below). 
 
-<details class="points-details" id="points">
+<details class="ai-details" id="points">
 <summary>What identifies the endpoints?</summary>
 
 A clock experiment involves two questions. What tells the observer to start and stop the clock? How much proper time elapses between those events? Reference matter fields can help answer the first question. The conditions that identify the events can also come from the gravitational geometry itself.
@@ -458,7 +458,10 @@ d_{\widetilde D_\Theta}(\varphi,\psi):=\sup\{\,|\varphi(a)-\psi(a)|:\ a=a^*,\ \|
 }
 $$
 
-**Where did the lapse go?** Return to the normal observer of §2. Along its worldline, $d\tau=N(t)\,dt$. For $N>0$ and $t_2>t_1$, the same elapsed duration has two expressions:
+<details class="ai-details" id="lapsego">
+<summary>Where did the lapse go?</summary>
+
+Return to the normal observer of §2. Along its worldline, $d\tau=N(t)\,dt$. For $N>0$ and $t_2>t_1$, the same elapsed duration has two expressions:
 
 $$
 \int_{t_1}^{t_2}N(t)\,dt
@@ -469,6 +472,8 @@ $$
 The derivative bound limits how much any admissible function can change between the endpoints. Accumulated proper time itself, $f(t)=\int_{t_1}^{t}N(u)\,du$, attains that bound. Relabeling the segment changes the lapse, the coordinate derivative and the endpoint labels together. The largest admissible difference stays the same.
 
 In this sense, the spectral distance has *already performed the integration*. For the positive one-dimensional metric $N(t)^2dt^2$, the classical Dirac operator gives $\lVert[D,f]\rVert=\sup_t |f'(t)|/N(t)$. Its unit commutator bound contains exactly the metric information that appears as the lapse in the integral. On the glued transition, $\lVert[\widetilde D_\Theta,a]\rVert\leq1$ plays the corresponding role. In the distinguished normal transition with trivial holonomy, the resulting metric separation is read as elapsed proper time. Its calculation requires no independent choice of lapse. The bridge supplies the further property required by the gravitational bracket: the bound itself is sensitive to the cross phase.
+
+</details>
 
 For the first mode, the construction gives explicit bounds of the form
 
