@@ -1343,6 +1343,97 @@ which is, after coarse graining, precisely the dynamical/“process version” o
 
 [Tor.QG II — Applications](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing)
 
+## Epilogue: A monist ontological synthesis for matter and spacetime geometry {#epilogue}
+
+Suppose a clock travels between two events and registers one second. General relativity assigns that same duration to the path even if we leave the clock out of the description. The clock tells us how the interval can be measured. What in the world accounts for there being an interval to measure? This is an *ontological* question. It asks what we take to exist when we say that one second elapsed along that path.
+
+One answer is that spacetime exists in its own right and the duration is a property of its geometry. Another is to take durations and distances as basic relations among events. Tor.QG explores a third possibility. The interval is realized by elementary physical processes, each of which has a duration, carries energy, and can exchange energy with other processes. This is the sense in which the proposal is *monist*. The clock and the geometry it measures play different roles, but both belong to a single material world. Even when the clock is absent, the processes that give the path its duration are still there.
+
+The black-hole calculation began with an elementary process having a spatial extent and a duration. The horizon entered later, when the energy of many such processes was related to the energy of a black hole. Consider now a region with no horizon, no ordinary matter, and no curvature. **What physically realizes an interval of proper time there?**
+
+The question already arises in classical gravity. Minkowski spacetime has zero gravitational energy in the usual asymptotic normalization. Yet two clocks can leave the same event, follow different timelike paths, and read different elapsed times when they meet again. A change of coordinates preserves that difference. There is a telling comparison with electromagnetism. On a small patch with zero electromagnetic field, one can choose a gauge in which the potential itself vanishes. The corresponding operation in linearized gravity removes a pure-gauge perturbation and leaves the Minkowski metric. It is precisely that surviving metric which gives the two clock readings.
+
+Earlier we used an expanding dust universe to explain how an event could be identified by the curvature encountered along a comoving worldline. Can the gravitational field supply a reference even after all ordinary matter has been removed? Imagine three short gravitational-wave pulses departing from a common event $O$ in different directions. Gravitational waves carry energy, so they qualify as material reference systems even if we reserve the word *material* for things that possess energy. Their three null directions at $O$ select a future timelike direction. Follow the freely falling trajectory with that initial direction, and call the event reached after a prescribed proper time $\tau_*$ **$Q$**.
+
+```{=html}
+<style>
+.torqg-epilogue-figure { margin: 1.5rem 0 1.7rem; }
+.torqg-epilogue-figure .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.torqg-epilogue-figure svg { display: block; width: 100%; height: auto; }
+.torqg-epilogue-figure .panel { font: 650 14px system-ui, sans-serif; fill: #303e39; }
+.torqg-epilogue-figure :is(.label, .lbl-b, .lbl-r) { font: italic 16px Georgia, serif; }
+.torqg-epilogue-figure .label { fill: #293732; }
+.torqg-epilogue-figure .lbl-r { fill: #924623; }
+.torqg-epilogue-figure .lbl-b { fill: #166179; }
+.torqg-epilogue-figure .note { font: 12px system-ui, sans-serif; fill: #42544a; }
+.torqg-epilogue-figure :is(.ray, .time, .axis, .guide) { fill: none; }
+.torqg-epilogue-figure .ray { stroke: #924623; stroke-width: 2.15; }
+.torqg-epilogue-figure .time { stroke: #166179; stroke-width: 2.4; }
+.torqg-epilogue-figure .axis { stroke: #55645e; stroke-width: 1.15; }
+.torqg-epilogue-figure .guide { stroke: #95a49d; stroke-width: 1; stroke-dasharray: 3 4; }
+@media (max-width: 590px) {
+  .torqg-epilogue-figure .panels { grid-template-columns: 1fr; }
+  .torqg-epilogue-figure svg { width: min(100%, 380px); margin: auto; }
+}
+</style>
+<figure class="torqg-epilogue-figure"><div class="panels">
+<svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 336 250" role="img" aria-label="The three pulse positions form a triangle. The spatial position of Q is its centroid." xmlns="http://www.w3.org/2000/svg"><title>The three pulse positions form a triangle. The spatial position of Q is its centroid.</title><text class="panel" x="11" y="20">Spatial positions at the time of Q</text><polygon points="293,175 37,108 112,36" fill="#fbf8f4" stroke="#aab8b4" stroke-dasharray="3 4"/><path class="ray" fill="none" stroke="#924623" stroke-width="2.15" d="M112.000,212.000 L293.000,175.000"/><polygon fill="#924623" points="209.740,192.020 201.301,190.683 202.503,196.561"/><circle cx="293.000" cy="175.000" r="4.2" fill="#924623" stroke="white" stroke-width="1"/><text x="301.000" y="170.000" class="lbl-r" text-anchor="start">P₁</text><path class="ray" fill="none" stroke="#924623" stroke-width="2.15" d="M112.000,212.000 L37.000,108.000"/><polygon fill="#924623" points="71.500,155.840 73.746,164.083 78.613,160.574"/><circle cx="37.000" cy="108.000" r="4.2" fill="#924623" stroke="white" stroke-width="1"/><text x="45.000" y="103.000" class="lbl-r" text-anchor="start">P₂</text><path class="ray" fill="none" stroke="#924623" stroke-width="2.15" d="M112.000,212.000 L112.000,36.000"/><polygon fill="#924623" points="112.000,116.960 109.000,124.960 115.000,124.960"/><circle cx="112.000" cy="36.000" r="4.2" fill="#924623" stroke="white" stroke-width="1"/><text x="120.000" y="31.000" class="lbl-r" text-anchor="start">P₃</text><path class="time" fill="none" stroke="#166179" stroke-width="2.4" d="M112.000,212.000 L147.333,106.333"/><polygon fill="#166179" points="129.667,159.167 124.285,165.802 129.975,167.705"/><circle cx="147.333" cy="106.333" r="4.2" fill="#166179" stroke="white" stroke-width="1"/><circle cx="112.000" cy="212.000" r="4.2" fill="#243734" stroke="white" stroke-width="1"/><text x="156.333" y="101.333" class="lbl-b" text-anchor="start">x<tspan baseline-shift="sub" font-size="10">Q</tspan></text><text x="112.000" y="235.000" class="note" text-anchor="middle">emission position</text></svg>
+<svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 336 250" role="img" aria-label="At the same emission-frame time the three null pulses are farther from the origin than Q." xmlns="http://www.w3.org/2000/svg"><title>At the same emission-frame time the three null pulses are farther from the origin than Q.</title><text class="panel" x="11" y="20">Time and radial distance</text><path class="axis" fill="none" stroke="#55645e" stroke-width="1.15" d="M43.000,215.000 L308.000,215.000"/><polygon fill="#55645e" points="308.000,215.000 300.000,212.000 300.000,218.000"/><path class="axis" fill="none" stroke="#55645e" stroke-width="1.15" d="M43.000,215.000 L43.000,32.000"/><polygon fill="#55645e" points="43.000,32.000 40.000,40.000 46.000,40.000"/><text x="315.000" y="220.000" class="label" text-anchor="start">r</text><text x="31.000" y="38.000" class="label" text-anchor="start">t</text><path class="guide" fill="none" stroke="#95a49d" stroke-width="1" stroke-dasharray="3 4" d="M43.000,68.000 L190.000,68.000"/><text x="38.000" y="73.000" class="label" text-anchor="end">t<tspan baseline-shift="sub" font-size="10">Q</tspan></text><path class="ray" fill="none" stroke="#924623" stroke-width="2.15" d="M43.000,215.000 L213.000,45.000"/><polygon fill="#924623" points="213.000,45.000 205.222,48.536 209.464,52.778"/><path class="time" fill="none" stroke="#166179" stroke-width="2.4" d="M43.000,215.000 L141.150,45.000"/><polygon fill="#166179" points="141.150,45.000 134.551,50.428 139.748,53.428"/><circle cx="43.000" cy="215.000" r="4.2" fill="#243734" stroke="white" stroke-width="1"/><circle cx="127.870" cy="68.000" r="4.2" fill="#166179" stroke="white" stroke-width="1"/><circle cx="190.000" cy="68.000" r="4.2" fill="#924623" stroke="white" stroke-width="1"/><text x="32.000" y="233.000" class="label" text-anchor="start">O</text><text x="119.870" y="61.000" class="lbl-b" text-anchor="end">Q</text><text x="220.000" y="49.000" class="lbl-r" text-anchor="start">r = t</text><text x="99.000" y="44.000" class="lbl-b" text-anchor="middle">r = t/√3</text><text x="206.000" y="82.000" class="note" text-anchor="start">pulses 1–3</text><text x="65.000" y="149.000" class="lbl-b" text-anchor="start">τ<tspan baseline-shift="sub" font-size="10">*</tspan></text></svg></div><figcaption>Three single pulses and the event they select. In the spatial view the pulses separate along three orthogonal directions. The radial view suppresses angles, so their three trajectories share the line <i>r</i> = <i>t</i>. The timelike geodesic reaches <i>Q</i> inside that radius.</figcaption></figure>
+```
+
+By the time the trajectory reaches $Q$, all three pulses have gone elsewhere. Its final stretch can lie in a flat neighbourhood. We can still say *which event $Q$ is*: the pulses supply the origin and direction, and the metric along the trajectory supplies the elapsed time. Now narrow attention to that final stretch. What, there, has the duration that enters this description?
+
+Tor.QG proposes that the interval is realized by elementary gravitational processes. The same microscopic transition enters in two places. Its spectral geometry gives a duration, and its contribution to the Yang–Mills action gives an energy. In the sheet description used above, $E_G=\ell t$. For a block with three-dimensional spatial volume $V_3$, the corresponding relation in the model’s geometric units is
+$$
+\frac{E_G}{V_3}=t .
+$$
+Here $t$ is the duration of the elementary process. Even if every such process in a flat region has exactly the same duration and energy, each interval can have a local physical realization. We would still need the earlier pulses to distinguish this occurrence from an otherwise identical one elsewhere.
+
+This suggests a single microscopic origin for two familiar aspects of gravity. At the scale of an elementary process, the geometric energy is already present in what gives the process its duration. At a horizon, its collective description gives a state energy whose change can be compared with the flux into the black hole. The opening example suggests a further test: can the same microscopic dynamics yield a flat state with zero asymptotic energy and a radiating state with the correct energy flux at infinity? That would let us follow the proposed connection from the proper time accumulated **after** a wave has passed to the gravitational energy carried away **by** the wave.
+
+<details class="ai-details">
+<summary>How do three lightlike directions select a timelike geodesic?</summary>
+
+Choose any future-directed tangent $k_i$ on each of the three distinct null rays at $O$. Write $s_{ij}=-g(k_i,k_j)>0$ for $i\ne j$ and set
+$$
+V=s_{23}k_1+s_{31}k_2+s_{12}k_3,\qquad
+u=\frac{V}{\sqrt{6s_{12}s_{23}s_{31}}}.
+$$
+Since $g(V,V)=-6s_{12}s_{23}s_{31}$, $u$ is future timelike and has unit norm in absolute value. Rescaling $k_i\mapsto a_i k_i$ multiplies $V$ and its normalizing factor by the same product $a_1a_2a_3$. Thus the rays and the metric select $u$ independently of all three pulse energies. The geodesic with initial data $(O,u)$ gives $Q=\exp_O(\tau_*u)$.
+
+For the illustration take $c=1$ and choose an emission frame in which the three spatial directions $\mathbf n_i$ are orthonormal. Representatives $k_i=(1,\mathbf n_i)$ have equal temporal components. The selected trajectory has velocity $(\mathbf n_1+\mathbf n_2+\mathbf n_3)/3$. At emission-frame time $t_Q$ its position is the centroid of the three pulse positions, its radius is $t_Q/\sqrt{3}$, and its elapsed proper time is $\sqrt{2/3}\,t_Q$.
+
+</details>
+
+<details class="ai-details">
+<summary>What can be gauged away in a flat region?</summary>
+
+For a concrete electromagnetic example, take $\chi=\alpha xy$, scalar potential $U=0$, and vector potential $\vec A=\nabla\chi=\alpha(y,x,0)$. Both $\vec E$ and $\vec B$ vanish. The transformation $A'_a=A_a+\partial_a f$ with $f=-\chi$ gives $A'_a=0$.
+
+In the stationary gravitational analogue write $g_{ab}=\eta_{ab}+\gamma_{ab}$. With $\varphi=0$ and $\vec A_g=\nabla\chi$, the only perturbation components are $\gamma_{0i}=\gamma_{i0}=-4\partial_i\chi$. Take $\alpha$ small on the patch and choose $\xi_0=4\chi$, $\xi_i=0$. Then
+$$
+\gamma'_{ab}=\gamma_{ab}+\partial_a\xi_b+\partial_b\xi_a=0,
+\qquad g'_{ab}=\eta_{ab}.
+$$
+Since $\nabla^2\chi=0$, the choice also preserves harmonic gauge. Exactly, any invertible coordinate Jacobian $J$ gives $\det(J^{\mathsf T}\eta J)=(\det J)^2\det\eta\ne0$. The flat metric retains its timelike intervals.
+
+</details>
+
+<details class="ai-details">
+<summary>Remark. What the construction establishes, and what Tor.QG adds</summary>
+
+The pulse prescription identifies an event. Requiring every elapsed interval to have a local, energy-bearing physical realization is a further premise. A relationalist can take the metric relations themselves as primitive. A substantivalist can take spacetime as their local bearer independently of its energy. On either reading, specifying all the energy-bearing entities still leaves a further primitive to be supplied, whether metric relations or a spacetime substance.
+
+The distinctive Tor.QG proposal is a finite process whose independently specified action and metric give the duration–energy relation above. The appeal of this synthesis is its ontological clarity. The processes that realize spacetime intervals are themselves capable of exchanging energy through their causal couplings. In this concrete sense, everything that exists physically is material. Energy-bearing entities exhaust the physical ontology, and metric relations express properties of those entities and their couplings.
+
+The three pulses illustrate the distinction. Their earlier emission helps identify the later event $Q$, while the elementary processes along the final stretch of the geodesic realize its duration locally. The departed pulses need exert no influence at a distance for that interval to elapse.
+
+The figure uses null rays and flat kinematics to illustrate the construction. The marked spacetime containing the pulses is distinct from a wholly unmarked Minkowski universe, in which no event is selected as $O$. Prescribing $\tau_*$ locates $Q$; independently marking a second endpoint would make the elapsed time a quantity one could compare between solutions.
+
+The preceding horizon calculation concerns the local energy of a specified family of accelerated observers. The radiation-filled Robertson–Walker example gives a complementary consistency check: microscopic configurations can realize the expansion constrained by the coarse Einstein equations and radiation conservation. Exact Minkowski space poses a different requirement. Any homogeneous contribution surviving as $\Lambda_{\mathrm{eff}}$ must vanish or be compensated in that sector. Recovering the flat reference state and the Bondi flux of a radiative excitation from the same dynamics remains open.
+
+</details>
+
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
