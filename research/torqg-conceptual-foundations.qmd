@@ -1389,8 +1389,7 @@ $$
 $$
 Here $t$ is the duration of the elementary process. Even if every such process in a flat region has exactly the same duration and energy, each interval can have a local physical realization. We would still need the earlier pulses to distinguish this occurrence from an otherwise identical one elsewhere.
 
-This suggests a single microscopic origin for two familiar aspects of gravity. At the scale of an elementary process, the geometric energy is already present in what gives the process its duration. At a horizon, its collective description gives a state energy whose change can be compared with the flux into the black hole. The opening example suggests a further test: can the same microscopic dynamics yield a flat state with zero asymptotic energy and a radiating state with the correct energy flux at infinity? That would let us follow the proposed connection from the proper time accumulated **after** a wave has passed to the gravitational energy carried away **by** the wave.
-
+This suggests a single microscopic origin for two familiar aspects of gravity. At the scale of an elementary process, the geometric energy is already present in what gives the process its duration. At a horizon, its collective description gives a state energy whose change can be compared with the flux into the black hole.
 <details class="ai-details">
 <summary>How do three lightlike directions select a timelike geodesic?</summary>
 
@@ -1429,8 +1428,6 @@ The distinctive Tor.QG proposal is a finite process whose independently specifie
 The three pulses illustrate the distinction. Their earlier emission helps identify the later event $Q$, while the elementary processes along the final stretch of the geodesic realize its duration locally. The departed pulses need exert no influence at a distance for that interval to elapse.
 
 The figure uses null rays and flat kinematics to illustrate the construction. The marked spacetime containing the pulses is distinct from a wholly unmarked Minkowski universe, in which no event is selected as $O$. Prescribing $\tau_*$ locates $Q$; independently marking a second endpoint would make the elapsed time a quantity one could compare between solutions.
-
-The preceding horizon calculation concerns the local energy of a specified family of accelerated observers. The radiation-filled Robertson–Walker example gives a complementary consistency check: microscopic configurations can realize the expansion constrained by the coarse Einstein equations and radiation conservation. Exact Minkowski space poses a different requirement. Any homogeneous contribution surviving as $\Lambda_{\mathrm{eff}}$ must vanish or be compensated in that sector. Recovering the flat reference state and the Bondi flux of a radiative excitation from the same dynamics remains open.
 
 </details>
 
