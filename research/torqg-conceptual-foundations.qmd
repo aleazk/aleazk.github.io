@@ -1431,6 +1431,19 @@ The figure uses null rays and flat kinematics to illustrate the construction. Th
 
 </details>
 
+<details class="ai-details" id="fundamental-constituent">
+<summary>If the Einstein equations describe an emerging aggregate, what information might they retain about a fundamental constituent?</summary>
+
+Consider a fluid described by Euler’s equations. Follow one infinitesimal portion of it through time. For pressureless dust, that element obeys Newton’s law of free fall or, in relativity, follows a timelike geodesic. Its share of the dust action is the particle action $S_m=-m\int d\tau$, from which we recover the particle’s momentum and Poisson brackets. This is a concrete sense in which a continuum theory **retains information from a more fundamental level**. Its action still contains the mechanics of one constituent.
+
+The same reasoning suggests following an infinitesimal portion of spacetime geometry. In Tor.QG, a short spatial segment sweeps out a sheet. GR supplies a Poisson bracket for geometric quantities associated with two portions of that sheet. The geometry itself enters this bracket. Tor.QG takes it as a clue to the more fundamental level, using it to specify how the corresponding observables of one finite quantum sheet fail to commute.
+
+What if we quantize waves of the continuum field itself? For a compressible fluid we obtain phonons, and for weak gravitational waves we obtain gravitons. In pressureless dust the sound mode disappears, yet the single-particle action and its brackets survive. In the Minkowski vacuum the gravitational-wave modes are unoccupied, yet the flat metric still assigns proper time and defines a causal response to perturbations.
+
+*Remark.* Dust supplies a material element whose history we can follow. Identifying a finite sheet as a fundamental constituent whose collective behavior gives rise to classical spacetime is the hypothesis Tor.QG adds.
+
+</details>
+
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
