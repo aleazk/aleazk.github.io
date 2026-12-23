@@ -163,17 +163,6 @@ $$
 
 where $q_{AB}=q_{ab}\,\partial_A X^a\,\partial_B X^b$ is the induced metric, $E^a{}_i$ is the densitized triad, and $n_a=\epsilon_{abc}\,\partial_1X^b\,\partial_2X^c$ is the surface normal covector density. The second expression makes the route to quantization visible: $n_aE^a{}_i\,d^2\sigma$ is precisely the electric flux through a surface element. LQG partitions $S$ into small patches and uses the quantum flux through each patch to construct the area operator. As with orbital angular momentum, a classical geometric quantity has been expressed in variables for which a quantum representation is already available. It is reasonable to ask whether one could do the same for proper time. [Ashtekar and Lewandowski, *Quantum Theory of Geometry I: Area Operators*](https://arxiv.org/abs/gr-qc/9602046)
 
-For a timelike curve $\gamma(t)=(t,x^a(t))$, the classical proper-time functional reads
-
-$$
-\Delta\tau[\gamma]
-=\int_{t_1}^{t_2}
-\sqrt{N^2-q_{ab}\bigl(\dot x^a+N^a\bigr)
-                    \bigl(\dot x^b+N^b\bigr)}\,dt ,
-$$
-
-where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it can indeed change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box below). 
-
 </details>
 
 <details class="ai-details" id="points">
@@ -198,6 +187,17 @@ In Tor.QG the spectral geometry assigns a duration to a specified transition bet
 
 <details class="ai-details" id="lapsestuff">
 <summary>Pure gauge?</summary>
+
+For a timelike curve $\gamma(t)=(t,x^a(t))$, the classical proper-time functional reads
+
+$$
+\Delta\tau[\gamma]
+=\int_{t_1}^{t_2}
+\sqrt{N^2-q_{ab}\bigl(\dot x^a+N^a\bigr)
+                    \bigl(\dot x^b+N^b\bigr)}\,dt ,
+$$
+
+where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it can indeed change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box above). 
 
 Suppose we could already construct a quantum spatial metric $q_{ab}$ on every slice. The difficulty is visible even for an observer moving normally to the slices: then $\dot x^a=-N^a$, the entire spatial term drops out, and
 
