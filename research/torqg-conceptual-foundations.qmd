@@ -131,6 +131,9 @@ $$
 [\widehat{\mathcal O}_1,\widehat{\mathcal O}_2].
 $$
 
+<details class="ai-details" id="whatmatters">
+<summary>The Lie algebra case</summary>
+
 What matters is **how the geometry enters the bracket**. Consider orbital angular momentum:
 
 $$
@@ -139,7 +142,14 @@ $$
 
 The right-hand side varies across phase space. We already know how to construct its quantum counterpart from position and momentum: $\widehat L_z=\widehat x\,\widehat p_y-\widehat y\,\widehat p_x$. Direct calculation gives $[\widehat L_x,\widehat L_y]=i\hbar\widehat L_z$. There is also an algebraic route. The three rotation generators close with fixed structure constants, so one can look for Hilbert-space representations of their Lie algebra. The electric flux generators at one end of a spin-network link in loop quantum gravity admit a similar angular-momentum representation.
 
+In addition, note that in the angular momentum (first approach) or area case, we already had the quantization of other variables which we could use to get these other functions from them. In the Poisson brackets for GR, instead, we already need a basic metric quantity, proper time, to express the commutation relations that could eventually lead to the quantization of that very same metric. This also happens in the Lie algebra approach to angular momentum, but since the commutation relations form a Lie algebra, by finding representatios and taking advantage of Lie group-theoretic properties we can quantize at the same time all the three angular momentum components. In the case of GR, there is no obvious Lie algebra one could exploit in this manner; in fact, it's known that, in standard canonical variables, the commutation relations explicitly do not form a Lie algebra, since the would-be structure constants are not actually phase space constant functionals.
+
+</details>
+
 Now vary the gravitational solution $g$ in the construction of §1. Even with the test functions $f,h$ held fixed, changing $g$ changes the causal propagator $E_g$ that pairs them. For the short timelike segments studied in the Foundations paper, the leading term in the bracket is sensitive to the proper duration that the geometry assigns to the process. To carry this dependence into the quantum theory, the quantum geometry must supply the interval that is to regulate the corresponding noncommutation.
+
+<details class="ai-details" id="arealqg">
+<summary>The case of LQG</summary>
 
 The area operator in loop quantum gravity suggests a natural strategy. Consider a spatial surface $S$ embedded in a slice by $x^a=X^a(\sigma^1,\sigma^2)$. Its classical area can be written in two equivalent ways,
 
@@ -164,6 +174,8 @@ $$
 
 where $N$ is the lapse and $N^a$ the shift. Note that, once the curve and its endpoints are given, the result of this integral is independent of both the curve's parameter and the chosen coordinate system (or spacetime slicing), while lapse and shift are not; if we vary the metric, instead, it can indeed change, thus revealing it's a true property of the geometry (the endpoints and curve need to be marked/selected relationally to make this selection physically sound, though; this is discussed in the box below). 
 
+</details>
+
 <details class="ai-details" id="points">
 <summary>What identifies the endpoints?</summary>
 
@@ -184,6 +196,9 @@ In Tor.QG the spectral geometry assigns a duration to a specified transition bet
 
 </details>
 
+<details class="ai-details" id="lapsestuff">
+<summary>Pure gauge?</summary>
+
 Suppose we could already construct a quantum spatial metric $q_{ab}$ on every slice. The difficulty is visible even for an observer moving normally to the slices: then $\dot x^a=-N^a$, the entire spatial term drops out, and
 
 $$
@@ -194,14 +209,14 @@ Prescribing a classical lapse between fixed coordinate endpoints now supplies th
 
 It is tempting to dismiss the lapse here as “pure gauge.” Its value does depend on the coordinates, but specifying it is essential to building the full **spacetime** metric from the spatial metrics and shift. It gives the proper separation of neighboring slices along their normal. But putting an $N$ is still a **classical prescription for the metric in the timelike direction**. The Poisson-bracket analysis points to precisely the issue that survives this simplification: observables associated with successive timelike segments already have a nonzero classical bracket whose leading term depends on their duration. In Tor.QG the corresponding timelike generators therefore have a noncommutative algebra. Equipping that algebra with a metric and extracting the duration of the transition is the quantum problem. The classical choice of an $N$ supplies no construction of that metric.
 
+</details>
+
 <details class="ai-details" id="adm">
 <summary>Gauge in ADM</summary>
 
 On the other hand, lapse and shift are indeed pure gauge in a sense in the ADM hamiltonian formulation of GR. In this framework, on the spatial slice at $t=0$ one specifies the pair $(q_{ab}, K_{ab})$ as a phase space point (must solve the constraints), which are the induced spatial metric and the extrinsic curvature, respectively. But to obtain a unique (in a suitable defined way) full spacetime solution, one needs to specify the lapse and shift, only after that one can solve the equations. But, given one fixing, varying the initial datum over phase space exhausts all the solutions, i.e., a different fixing gives the same full family of solutions, thus showing that lapse and shift are indeed just pure gauge associated to the liberty, for a given metric, to slice spacetime in different ways. Yet, as we saw, one can make this choice or fixing (even a trivial one by choosing $N=1$, locally, in Gaussian normal coordinates) and the proper time, a true property of the geometry, should not change. What happens is that, in the relational prescription, the other metric quantities we use to also mark those same endpoints will change value as we change the solution; thus, event if the proper time value elapased is, e.g., $\Delta\tau=1$ for this curve, the other changing values at the endpoints of the other properties on this interval allow to separate different solutions.
 
 </details>
-
-In addition, note that in the angular momentum (first approach) or area case, we already had the quantization of other variables which we could use to get these other functions from them. In the Poisson brackets for GR, instead, we already need a basic metric quantity, proper time, to express the commutation relations that could eventually lead to the quantization of that very same metric. This also happens in the Lie algebra approach to angular momentum, but since the commutation relations form a Lie algebra, by finding representatios and taking advantage of Lie group-theoretic properties we can quantize at the same time all the three angular momentum components. In the case of GR, there is no obvious Lie algebra one could exploit in this manner; in fact, it's known that, in standard canonical variables, the commutation relations explicitly do not form a Lie algebra, since the would-be structure constants are not actually phase space constant functionals.
 
 One therefore encounters an apparent circle:
 
