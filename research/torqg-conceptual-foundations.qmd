@@ -1404,7 +1404,7 @@ $$
 $$
 Here $t$ is the duration of the elementary process. Even if every such process in a flat region has exactly the same duration and energy, each interval can have a local physical realization. We would still need the earlier pulses to distinguish this occurrence from an otherwise identical one elsewhere.
 
-This suggests a single microscopic origin for two familiar aspects of gravity. At the scale of an elementary process, the geometric energy is already present in what gives the process its duration. At a horizon, its collective description gives a state energy whose change can be compared with the flux into the black hole.
+This suggests a single microscopic origin for two familiar aspects of gravity. At the scale of an elementary process, the geometric energy is already present in what gives the process its duration. At a horizon, its collective description gives a state energy whose change can be compared with the flux into the black hole; of course, we know that macroscopically this latter phenomenom has an alternative description via spacetime curvature and the EFEs, which on the horizon take* the form of the first law of black hole mechanics, but can only inderectly hint at the area term being really an energy. *this is standard: the area is related to the expansion of the null geodesics that generate the horizon, which in turn is related to the Ricci curvature via the Raychaudhuri equation, and, finally, curvature which is releted to the ordinary matter energy flux on the horizon via EFEs.
 <details class="ai-details">
 <summary>How do three lightlike directions select a timelike geodesic?</summary>
 
