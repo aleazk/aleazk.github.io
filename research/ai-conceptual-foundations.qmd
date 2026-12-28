@@ -61,6 +61,17 @@ This motivates a second question: **where does an observation lie relative to th
 
 ### Changing the geometry without reducing the dimension {#compression}
 
+```{=html}
+<div style="max-width: 550px; margin: 1.25rem auto;">
+<blockquote class="twitter-tweet" data-align="center" data-dnt="true" data-conversation="none">
+<p lang="en" dir="ltr">The #1 thing holding back AI is that no one really understands high-dimensional spaces.</p>
+<a href="https://x.com/pmddomingos/status/1771993516945895722"><img src="https://pbs.twimg.com/media/GJditmFa8AA7LPs.jpg?name=orig" width="850" height="400" style="max-width: 100%; height: auto;" alt="Geoffrey Hinton jokes that to picture 14 dimensions, you can imagine three and say ‘fourteen’ very loudly." loading="lazy"></a>
+<p>— Pedro Domingos (@pmddomingos) <a href="https://x.com/pmddomingos/status/1771993516945895722">March 24, 2024</a></p>
+</blockquote>
+</div>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+```
+
 High-dimensional geometry creates a difficulty for a Gaussian latent prior. Typical samples from $\mathcal N(0,I_n)$ have radii close to $\sqrt n$, and almost every direction lies near the equator perpendicular to any fixed axis. Yet this narrow belt contains an enormous range of distinct directions: a finite training set can remain very sparse within it. Concentration near an equator does not mean concentration into a small, densely populated neighbourhood.
 
 ![In high dimension, a narrow belt around any fixed equator contains most of the uniform measure on the sphere. The chosen north-pole direction is arbitrary. Schematic from my thesis.](../assets/ai/equatorial-belt.webp){fig-alt="A sphere with a shaded equatorial belt illustrating concentration of measure." width=80%}
