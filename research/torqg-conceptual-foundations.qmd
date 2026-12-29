@@ -230,6 +230,33 @@ The counterexample provides a useful illustration of the difficulty that motivat
 
 </details>
 
+<details class="ai-details" id="reading-projectors">
+<summary><span>7.</span> What does the transition probability actually measure?</summary>
+
+*Foundations, §§3.1.1 and 3.4*
+
+This is an example in which the agents identified a genuine mistake in my derivation. Several of them noticed that the problem was already visible at $t=0$.
+
+I had treated the projectors associated with two different micro-spacetimes as mutually orthogonal in the calculation of their populations. The fact that they belong to different embedded tori does not imply this. In the four-generator example, if both projectors have trace $s$, preparing the system in the state $p_2/s$ gives a probability $s$ of obtaining a positive result upon testing $p_1$, even before any transition has occurred.
+
+How, then, could the probability of the transition from $2$ to $1$ start at zero, as required by the formula on which much of the subsequent development relies?
+
+**The physical question I had in mind was whether the system had actually undergone the quantum jump from one micro-spacetime to the other by time $t$.** I had inadvertently identified this with the probability of obtaining a positive result upon measuring the target projector at time $t$. The two questions coincide in the familiar two-state decay model I was using as a guide. Here they can have different answers.
+
+Section 3.4 already explains why this distinction matters physically in Tor.QG. I take the actual occurrence of quantum collapse to be the fundamental source of change. This suggests counting the first occurrence of the designated jump directly.
+
+With the same purely dissipative Lindblad generator and the same causal channel, the probability of no jump up to $t$ for an initially active state is $e^{-\gamma t}$. Consequently,
+
+$$
+P_{2\to1}(t)=1-e^{-\gamma t}.
+$$
+
+Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. The original correction for unequal trace weights follows as well. Neither result requires orthogonality of the two geometric projectors.
+
+The derivation in §3.1.1 therefore needs to be replaced. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
+
+</details>
+
 ### What would constitute a serious objection?
 
 The preceding examples should give some indication of the level at which I believe the proposal ought to be critically examined.

@@ -26,7 +26,7 @@ This list contains peer-reviewed publications, accepted work, and research prepr
 
 <div class="project-note">
 <strong>Before reading Tor.QG, especially with AI</strong><br>
-If you give the paper to an AI agent, ask it to check the assumptions and intended scope of each result before drawing conclusions about the theory as a whole. <a href="research/torqg-conceptual-foundations.html#reading-torqg">Read the methodological note, six examples and a suggested prompt.</a>
+If you give the paper to an AI agent, ask it to check the assumptions and intended scope of each result before drawing conclusions about the theory as a whole. <a href="research/torqg-conceptual-foundations.html#reading-torqg">Read the methodological note, seven examples and a suggested prompt.</a>
 </div>
 :::
 
