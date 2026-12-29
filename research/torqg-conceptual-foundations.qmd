@@ -45,6 +45,213 @@ $$
 
 This is the point that most easily gets lost when Tor.QG is interpreted using definitions imported from other approaches to quantum gravity.
 
+## A methodological note on reading Toroidal Quantum Gravity {#reading-torqg}
+
+### Why simplify so drastically?
+
+Part of my motivation for developing Tor.QG came from my own experience studying other approaches to quantum gravity, particularly Loop Quantum Gravity, and encountering the extraordinary conceptual and mathematical difficulties associated with the implementation of the dynamics, for instance through the Hamiltonian or Master Constraint programmes.
+
+I became increasingly interested in exploring a different strategy. How much of the original physical and mathematical structure could one discard while retaining enough of it to obtain physically meaningful information about quantum spacetime?
+
+Throughout the development of Tor.QG, I have deliberately chosen particularly simple mathematical realizations, restricted classes of configurations, effective dynamical laws and, whenever possible, the simplest available solutions to the problems encountered. Even with these simplifications, obtaining a reasonably coherent physical picture proved considerably difficult.
+
+There is, of course, a genuine risk of discarding too much. Exploring where this happens is itself an important part of the research programme. My expectation is that more general treatments will introduce corrections to several of the results presented here, while potentially retaining much of the underlying physical picture.
+
+### A warning concerning AI-assisted readings
+
+Given the length and multidisciplinary character of the Foundations paper, I expect many prospective readers to first submit it to an AI agent for an explanation or critical assessment.
+
+**I strongly recommend exercising some care when doing so.**
+
+I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
+
+These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
+
+However, a recurring difficulty also became apparent. An agent would examine a result under a substantially more general interpretation than the one intended, produce a perfectly legitimate counterexample under that interpretation, and occasionally draw disproportionately severe conclusions concerning the physical soundness of the proposal.
+
+In several instances, a very short clarification of the physical setup substantially changed the assessment. Sometimes the relevant restriction was already present in the paper. Sometimes it was implicit in the construction. In other cases, the discussion revealed that I had indeed failed to express it adequately.
+
+The following are some particularly instructive examples.
+
+<details class="ai-details" id="reading-conformal">
+<summary><span>1.</span> The conformal degree of freedom and Einstein's field equations</summary>
+
+*Foundations, §11 and Appendix G*
+
+Several agents independently identified what initially appeared to be a fundamental obstruction to the classical reasoning motivating Tor.QG.
+
+They considered a purely conformal metric perturbation and imposed the complete set of linearized vacuum Einstein equations. They correctly observed that, even in Minkowski spacetime, the remaining tensor equations impose additional restrictions beyond the scalar wave equation obtained by taking the trace. These restrictions eliminate the freely propagating conformal perturbations employed in the subsequent argument.
+
+**My clarification was that I was deliberately freezing the causal degrees of freedom and studying the dynamics of the conformal factor alone, allowing an arbitrary fixed causal structure.** I was consequently leaving aside the equations associated with variations of the frozen degrees of freedom.
+
+Once this distinction is made, the intended calculation admits a particularly simple formulation. Restrict the metric variations to conformal variations from the outset. The resulting vacuum equation is $R=0$, whose linearization under the normalized conformal perturbation gives precisely
+
+$$
+\Box_g\varphi=0.
+$$
+
+The scalar causal propagator then has a natural place in this reduced classical problem.
+
+The paper explicitly introduces the restriction to a fixed causal structure and explains the heuristic character of this part of the construction. However, its subsequent references to the full vacuum solution space make the stronger interpretation understandable. The distinction between restricting the dynamical problem before variation and restricting the solutions of the complete field equations needs to be made considerably clearer.
+
+The physical question is whether this deliberately impoverished classical model retains useful information about the quantum structure of spacetime. Establishing that the conformal factor constitutes an independent gravitational radiation mode of vacuum GR was never my objective.
+
+</details>
+
+<details class="ai-details" id="reading-generators">
+<summary><span>2.</span> Can a change of generators eliminate the causal relations?</summary>
+
+*Foundations, §2 and Appendix A*
+
+One agent constructed an interesting change of generators of the ambient noncommutative torus under which the off-diagonal terms representing a particular causal coupling disappear.
+
+Taken at face value, this suggests that the causal relations of the theory might be mere artifacts of an arbitrary choice of algebraic presentation.
+
+The calculation implicitly tests whether the coupling can be recovered from the abstract ambient algebra alone, independently of the identification of its physical subsystems.
+
+**The relevant clarification is that the individual micro-spacetimes are specified as particular embedded subalgebras, with distinguished spatial and temporal generators.**
+
+The elimination of the coupling in the example involves mixing generators belonging to different micro-spacetimes. Consequently, the new decomposition describes different candidate subsystems. It does not establish that the originally specified physical processes have ceased to be coupled.
+
+The embedding is already explicitly included among the data of a micro-spacetime in Definition 2. What deserves further clarification is which transformations preserve the physical configuration and how the family of physical sheets is selected before establishing their mutual causal relations.
+
+</details>
+
+<details class="ai-details" id="reading-durations">
+<summary><span>3.</span> Does the transition probability really imply discrete durations?</summary>
+
+*Foundations, §§3.5 and 6.9*
+
+Two closely related objections arose here.
+
+First, the agents observed that an ordinary branching process can be probabilistically normalized for arbitrary values of the sheet areas. Consequently, normalization of such a process cannot, by itself, produce a discrete area spectrum.
+
+This is correct. The normalization used to obtain the effective spectrum concerns a particular auxiliary experiment involving a finite collection of mutually exclusive alternatives originating from a common source. In its simplest homogeneous realization, the additional condition is
+
+$$
+k\left(1-e^{-1/A_k}\right)=1.
+$$
+
+The distinction between this prescription and the physical branching process is already explicit in §3.5. Several agents recognized it themselves. The remaining question concerns the physical justification of the prescription.
+
+Second, the agents observed that specifying a discrete area $A$ still allows continuously many combinations of spatial length and temporal duration satisfying
+
+$$
+\ell_s\ell_t=A.
+$$
+
+Again, this is correct.
+
+**The intended construction selects the minimum admissible temporal duration associated with each area.** Under the Lorentzian restriction employed in the paper, this gives
+
+$$
+\ell_t^{\min}=\sqrt A.
+$$
+
+Section 6.9 explicitly discusses isotropy, the freedom to choose one of the two lengths, and the subsequent collection of the minimum values. The transition from these minima to the elementary duration spectrum could nevertheless be stated more carefully.
+
+Allowing more general sheet shapes is entirely compatible with investigating these distinguished elementary scales. Indeed, more general configurations become important in the Applications paper.
+
+</details>
+
+<details class="ai-details" id="reading-distance">
+<summary><span>4.</span> The noncommutative distance and the minimum quantum duration</summary>
+
+*Foundations, §§8.4–8.8 and Appendix E*
+
+This was perhaps the most instructive example of the entire exercise.
+
+Several agents observed that the effective Dirac operator employed in the glued-sheet construction leaves a relative algebraic direction undetected. They constructed pairs of states whose spectral distance is infinite, as well as pairs whose distance can become arbitrarily small.
+
+These observations appear devastating if one interprets the proposed minimum duration as a universal positive lower bound on the distance between arbitrary distinct states of the ambient algebra.
+
+There were, however, two important restrictions in the physical calculation.
+
+- The construction deliberately employs an effective two-dimensional differential geometry, retaining the directions relevant to the simplified transition being studied.
+- The numerical distance calculation considers the first transverse modes, with a normalized distinction between the endpoint states.
+
+**In particular, I was taking**
+
+$$
+\max\{d_1,d_2\}=1,
+\qquad
+d_i=|\varphi(V_i)-\psi(V_i)|.
+$$
+
+This last assumption had remained tacit in passing from the general expressions of Appendix E to the numerical bounds in §8.8.
+
+The distinction is physically important. One can always make two states increasingly indistinguishable by mixing them with a common state. Such a procedure simultaneously removes the distinction that the proposed elementary clock is intended to measure.
+
+With the normalized first-mode measurement specified, the characteristic lower bound survives. A subsequent analysis also shows that its minimum is attainable within this restricted model, and that suitable endpoint preparations can realize the proposed identification $\tau_\Theta=\Theta$ throughout the relevant interval.
+
+The agents also uncovered a genuine normalization error in the Fourier-mode estimate and an unjustified extension of a restricted upper bound to the full algebra. Both require correction. The original first-mode upper bound acquires an additional factor of $\sqrt{2}$.
+
+What survives is the possibility of obtaining the proposed elementary time scale from this particularly simple noncommutative geometric measurement. Establishing a unique physical prescription for the endpoint states, or extending the result to a more general spectral geometry, remains a separate problem.
+
+</details>
+
+<details class="ai-details" id="reading-extinction">
+<summary><span>5.</span> Does the microscopic dynamics inevitably lead to extinction?</summary>
+
+*Foundations, §5. Applications, §§5–7 and Appendices D–E*
+
+Two agents obtained a particularly interesting mathematical result. Under a specific combination of the original geometry-only activation law, minimum sheet area and area-conserving fragmentation, the probability of indefinite survival of a branching process originating from a finite sheet vanishes.
+
+The immediate temptation is to conclude that the theory cannot produce an extended spacetime, or even sustain the causal propagation of matter.
+
+**My clarification was that the physical objective of the fragmentation mechanism is to generate sufficiently many near-minimal sheets on a future spatial slice, producing a microscopic granulation of space.**
+
+Once such a granulation exists, the problem of causal propagation of matter is addressed through a different argument. An elementary sheet can retain its characteristic size as matter propagates through the connected microscopic geometry. There is no physical requirement that each such sheet continue to fragment in order for propagation to occur.
+
+Consider, for instance, the distinction between generating an enormous number of elementary constituents during an inflationary phase and subsequently transporting radiation through the resulting geometry. These are two quite different physical problems.
+
+This distinction is already developed explicitly in the Applications paper, particularly in its discussion of causal percolation and free radiation transport.
+
+The extinction result remains an interesting restriction on the particular branching model examined by the agents. The relevant quantitative questions for the proposed cosmological mechanism concern the amount of granulation that can actually be produced, its connectivity, and the subsequent persistence of the causal support required for transport.
+
+</details>
+
+<details class="ai-details" id="reading-lorentz">
+<summary><span>6.</span> Does the discrete Lorentz group violate macroscopic Lorentz invariance?</summary>
+
+*Foundations, §7 and Appendix D*
+
+Another agent exhibited an example in which an exact discrete Lorentz transformation of the integer labels fails to preserve the physical interval obtained after assigning the corresponding spectral lengths.
+
+The calculation tests whether the nonlinear assignment of physical lengths to integer labels intertwines the discrete arithmetic Lorentz action with the usual Lorentz action on physical coordinates.
+
+**The paper explicitly distinguishes these two operations.**
+
+At the microscopic level, one studies exact transformations preserving the arithmetic structure. At the macroscopic level, the proposed effective prescription acts on coarse physical coordinates and subsequently approximates the transformed values by admissible spectral coordinates, whose separation decreases at large scales.
+
+Appendix D discusses precisely why these operations cannot generally be interchanged. It also investigates the absence of small rapidities in the integral subgroup and a possible enlargement through rational transformations at coarser resolutions.
+
+The counterexample provides a useful illustration of the difficulty that motivates this construction. The outstanding physical problem is to establish how the effective transformation and transport laws emerge from the microscopic theory.
+
+</details>
+
+### What would constitute a serious objection?
+
+The preceding examples should give some indication of the level at which I believe the proposal ought to be critically examined.
+
+A particularly serious objection would be one demonstrating that the simplified physical assumptions are mutually incompatible, that a proposed mechanism fails even within its intended regime, that a discarded degree of freedom is indispensable for the phenomenon under investigation, or that the resulting framework makes physical predictions incompatible with observation.
+
+These are precisely the kinds of difficulties I am interested in identifying.
+
+There is also considerable value in identifying mathematical errors in the particular realizations employed throughout the paper. Their physical significance must be assessed individually. A missing normalization factor, an unnecessarily general theorem, an unjustified physical prescription and a contradiction between fundamental physical assumptions have very different consequences for a research programme.
+
+### A suggested instruction for AI-assisted readings
+
+Readers wishing to employ an AI agent to assess the theory may find the following instruction useful.
+
+> Before critically assessing a result, reconstruct the intended physical argument and identify the assumptions, simplifications and particular choices under which it is being developed. Consider both explicit assumptions and plausible implicit ones supported by the surrounding discussion.
+>
+> When presenting a counterexample, establish whether it belongs to the intended physical regime. If a mathematical statement fails as written, investigate whether a minimal correction or restriction recovers the intended physical result.
+>
+> Distinguish clearly between an error in a particular mathematical realization, an insufficiently justified physical assumption, an open generalization and an inconsistency affecting the fundamental physical picture.
+>
+> Give the strongest objections that survive this examination. Apply the same critical standard to any proposed resolution.
+
 ## 1. The classical problem comes first
 
 The motivation begins before noncommutative geometry enters.
