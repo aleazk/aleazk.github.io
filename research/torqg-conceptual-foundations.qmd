@@ -233,11 +233,11 @@ The counterexample provides a useful illustration of the difficulty that motivat
 <details class="ai-details" id="reading-projectors">
 <summary><span>7.</span> What does the transition probability actually measure?</summary>
 
-*Foundations, §§3.1.1 and 3.4*
+*Foundations, opening of §3, §§3.1.1 and 3.4*
 
 This is an example in which the agents identified a genuine mistake in my derivation. Several of them noticed that the problem was already visible at $t=0$.
 
-I had treated the projectors associated with two different micro-spacetimes as mutually orthogonal in the calculation of their populations. The fact that they belong to different embedded tori does not imply this. In the four-generator example, if both projectors have trace $s$, preparing the system in the state $p_2/s$ gives a probability $s$ of obtaining a positive result upon testing $p_1$, even before any transition has occurred.
+I had treated the projectors associated with two different micro-spacetimes as mutually orthogonal in the calculation of their populations. The fact that they belong to different embedded tori does not imply this. In the four-generator example, if the two main projectors have the same trace $s$ and $p_i=\Pi_i$, preparing the system in the state $p_2/s$ gives a probability $s$ of obtaining a positive result upon testing $p_1$, even before any transition has occurred.
 
 How, then, could the probability of the transition from $2$ to $1$ start at zero, as required by the formula on which much of the subsequent development relies?
 
@@ -245,15 +245,21 @@ How, then, could the probability of the transition from $2$ to $1$ start at zero
 
 Section 3.4 already explains why this distinction matters physically in Tor.QG. I take the actual occurrence of quantum collapse to be the fundamental source of change. This suggests counting the first occurrence of the designated jump directly.
 
-With the same purely dissipative Lindblad generator and the same causal channel, the probability of no jump up to $t$ for an initially active state is $e^{-\gamma t}$. Consequently,
+**There was a second question. Does the operator implementing this jump actually exist?** In the opening of §3 I had used equality of the trace weights to conclude that a partial isometry $w$ carries the source projector into the target projector. This implication holds for projections in a single irrational noncommutative two-torus. Here, however, the two projectors belong to different sheets of a four-torus.
+
+Even for two identical sheets, the standard Powers–Rieffel projectors can have the same trace while their [Chern numbers distinguish the two coordinate planes](https://arxiv.org/pdf/1506.04492#page=18). No partial isometry in the original four-torus $C^*$-algebra connects that pair.
+
+The distinction between the two roles of the projectors, already emphasized at the beginning of §3, suggests a natural resolution. I retain the original sheet algebras for the spectral geometry. For quantum probability and the effective dynamics I use the von Neumann algebra obtained by taking the weak closure of the two sheets together in the representation defined by their canonical trace. In the four-generator model with irrational sheet parameters and only a timelike cross coupling, this algebra is a type $\mathrm{II}_1$ factor. Here equal trace **does** guarantee the existence of $w$. The choice of a particular channel remains part of the physical model.
+
+With the channel so obtained and the same purely dissipative Lindblad generator, the probability of no jump up to $t$ for an initially active state is $e^{-\gamma t}$. Consequently,
 
 $$
 P_{2\to1}(t)=1-e^{-\gamma t}.
 $$
 
-Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. The original correction for unequal trace weights follows as well. Neither result requires orthogonality of the two geometric projectors.
+Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. For unequal trace weights $a$ and $b$, the fraction of the uniformly prepared source $\Pi_2/b$ that can participate is $\min\{a,b\}/b$, as in the original formula. Neither result requires orthogonality of the two geometric projectors.
 
-The derivation in §3.1.1 therefore needs to be replaced. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
+The opening of §3 and the derivation in §3.1.1 therefore both need revision. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
 
 </details>
 
