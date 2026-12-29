@@ -65,6 +65,8 @@ Given the length and multidisciplinary character of the Foundations paper, I exp
 
 I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
 
+For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b33a8d0-ac10-83ec-a8a1-b89d180cc1d5?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
+
 These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
 
 However, a recurring difficulty also became apparent. An agent would examine a result under a substantially more general interpretation than the one intended, produce a perfectly legitimate counterexample under that interpretation, and occasionally draw disproportionately severe conclusions concerning the physical soundness of the proposal.
