@@ -65,7 +65,7 @@ Given the length and multidisciplinary character of the Foundations paper, I exp
 
 I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
 
-For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b34823b-71dc-83ec-b50d-c0ba11aadbc2?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
+For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b34892e-6988-83ec-8c85-0356183e8d2b?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
 
 These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
 
