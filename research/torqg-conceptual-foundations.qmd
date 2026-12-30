@@ -55,6 +55,8 @@ I became increasingly interested in exploring a different strategy. How much of 
 
 Throughout the development of Tor.QG, I have deliberately chosen particularly simple mathematical realizations, restricted classes of configurations, effective dynamical laws and, whenever possible, the simplest available solutions to the problems encountered. Even with these simplifications, obtaining a reasonably coherent physical picture proved considerably difficult.
 
+There may also be a physical reason why some of these simplifications are necessary. As I explain in <a href="#fundamental-constituent" onclick="document.getElementById('fundamental-constituent').open = true">the final box of the epilogue</a>, by following a single infinitesimal element of pressureless dust we can recover the mechanics of a particle from the continuum theory. If the Einstein field equations describe the collective behaviour of an emerging aggregate, what information might they still retain about the propagation of a single constituent? In Tor.QG I follow an infinitesimal spatial segment through time and examine the Poisson brackets of geometric quantities on the sheet it sweeps out. If one takes this analogy seriously, isolating that information may require setting aside precisely those features of the dynamics that arise only collectively.
+
 There is, of course, a genuine risk of discarding too much. Exploring where this happens is itself an important part of the research programme. My expectation is that more general treatments will introduce corrections to several of the results presented here, while potentially retaining much of the underlying physical picture.
 
 ### A warning concerning AI-assisted readings
