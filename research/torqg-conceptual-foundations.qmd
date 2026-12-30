@@ -65,7 +65,7 @@ Given the length and multidisciplinary character of the Foundations paper, I exp
 
 I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
 
-For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b34892e-6988-83ec-8c85-0356183e8d2b?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
+For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b34a25a-0f9c-83ec-b8a4-63d57519b71f?ogimg=plain), including the original prompts, the agents’ objections, my replies and the subsequent revisions.
 
 These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
 
@@ -165,7 +165,7 @@ Allowing more general sheet shapes is entirely compatible with investigating the
 <details class="ai-details" id="reading-distance">
 <summary><span>4.</span> The noncommutative distance and the minimum quantum duration</summary>
 
-*Foundations, §§8.4–8.8 and Appendix E*
+*Foundations, §§8.4–8.8 and Appendices E and H*
 
 This was perhaps the most instructive example of the entire exercise.
 
@@ -190,11 +190,11 @@ This last assumption had remained tacit in passing from the general expressions 
 
 The distinction is physically important. One can always make two states increasingly indistinguishable by mixing them with a common state. Such a procedure simultaneously removes the distinction that the proposed elementary clock is intended to measure.
 
-With the normalized first-mode measurement specified, the characteristic lower bound survives. A subsequent analysis also shows that its minimum is attainable within this restricted model, and that suitable endpoint preparations can realize the proposed identification $\tau_\Theta=\Theta$ throughout the relevant interval.
+The agents also uncovered a genuine normalization error in the Fourier-mode estimate and an unjustified extension of a restricted upper bound to the full algebra. I corrected both in the revision used for the second reading. The original first-mode upper bound acquires an additional factor of $\sqrt{2}$.
 
-The agents also uncovered a genuine normalization error in the Fourier-mode estimate and an unjustified extension of a restricted upper bound to the full algebra. Both require correction. The original first-mode upper bound acquires an additional factor of $\sqrt{2}$.
+**Are the states chosen by hand to obtain the identity?** The classical bracket gives us the relation we want to quantize. Once its proportionality constant is normalized to one, we require $\tau_\Theta=\Theta$. What I had to establish was that a quantum system satisfying this requirement exists.
 
-What survives is the possibility of obtaining the proposed elementary time scale from this particularly simple noncommutative geometric measurement. Establishing a unique physical prescription for the endpoint states, or extending the result to a more general spectral geometry, remains a separate problem.
+Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$, inclusive. The latest revision goes further. Among all pairs at unit contrast, the equality fixes the two numbers $\{d_1,d_2\}=\{1,r_\Theta\}$ uniquely up to interchange. This leaves freedom in the full states. Appendix H shows how one such pair arises from localized jumps.
 
 **Can the clock actually read the events of §3?** In the second round, three readers asked what happens if one uses the states immediately before and after the quantum jump as the endpoints in §8.8. With the lifts of Appendix E, the contrast for each projector $p_i$ of trace $s>0$ satisfies
 
@@ -206,7 +206,15 @@ One can see why by concentrating all the available weight in a single arc of the
 
 The objection is correct at every positive $s$. But the upper bound itself suggests a question. **What is physically getting smaller as $s\to0$?** If it were the duration of the elementary process, we would be defeating the very purpose of the construction. In Appendix H it is the fraction of each sheet occupied by the event. I explain the distinction in [example 7](#reading-projectors) below.
 
-The restriction to the first modes remains essential. Two readers showed that, with the same endpoints and effective seminorm, allowing all harmonics gives a distance strictly larger than $\Theta$ on the interval considered. What determines the modes resolved by the physical clock remains an open question.
+**Why stop at the first modes?** Two readers showed that allowing all harmonics increases the distance beyond $\Theta$ for the same endpoints and effective seminorm on the interval considered. The latest revision gives a simple example. At $\Theta=1/3$, adding just the third harmonic allows the test
+
+$$
+a=\tfrac13\operatorname{Re}V_1+\tfrac16\operatorname{Re}(V_1^3).
+$$
+
+The cubic term commutes with the bridge. The test still satisfies the bound, yet the same endpoints now give $1/2$. The enlarged distance is therefore at least $1/2$, and these endpoints cease to satisfy the quantization condition.
+
+My reason for using the plain generators goes back to the classical construction in Remark 11.1. In the infinitesimal description, in normal coordinates, these are the variables we start with. All powers already exist in the quantum algebra. Interpreting them as labels for the different possible durations of a finite micro-process presupposes a rule for those values. The probabilistic dynamics supplies that rule independently. The restriction is on the tests used in the first measurement. The states themselves may contain higher harmonics.
 
 </details>
 
@@ -302,6 +310,7 @@ All five initial assessments raised the objection concerning the probability at 
 - [First reading · 27 October 2026 manuscript (PDF)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing) — the 151-page manuscript discussed in the original examples.
 - [Second reading · 30 December 2026, 10:42 AEST (PDF)](https://drive.google.com/file/d/15cHaAaQnj_SeJMt-X4R1qamEDyuxrwGY/view?usp=drivesdk) — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
 - [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
+- [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) · [LaTeX source (ZIP)](https://drive.google.com/file/d/1GZLHyOXG-TiYpuaBn213lqM-StyYo2Yt/view?usp=drivesdk) — the 155-page revision following both readings. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
 
 ### What would constitute a serious objection?
 
@@ -749,14 +758,19 @@ One has constructed an algebraic object representing the **transition sheet itse
 
 The diagonal Dirac calculus on the glued geometry is insensitive to the relative timelike mode $V_1V_2^*$. It therefore misses the cross relation whose classical counterpart was sensitive to duration. Tor.QG introduces an off-diagonal Higgs-like bridge (in the NCG interpretation of the Higgs field) built from the two timelike generators. Through its commutators, the same phase that governs the exchange of $V_1$ and $V_2$ enters the spectral distance formula. A key aspect of this off-diagonal Higgs-like field is that its appearance only involves the additional ingredient of tensoring with the algebra of a two-points space, i.e., a finite geometry, which means that this construction does not add extra spectral dimensions, case in which the transition geometry would become a three dimensional object, and instead the full Dirac calculus we obtain is still two dimensional.
 
-One can therefore calculate an actual noncommutative metric separation in the transition direction:
+Take two states $\varphi,\psi$ that agree on the common spatial circle. To distinguish the endpoints by one unit in at least one temporal direction, we impose
 
 $$
-\boxed{
-\tau_\Theta
-=
-d_{\widetilde D_\Theta}(\varphi,\psi):=\sup\{\,|\varphi(a)-\psi(a)|:\ a=a^*,\ \|[\widetilde D_\Theta,a]\|\le 1\,\}.
-}
+d_i=|\varphi(V_i)-\psi(V_i)|,\qquad \max\{d_1,d_2\}=1.
+$$
+
+For this first measurement we use the two temporal generators and their adjoints. Write $a=\operatorname{Re}(z_1V_1+z_2V_2)$, with $z_1,z_2\in\mathbb C$. The effective seminorm $L_\Theta^\vee$ takes the larger of the diagonal and inverse-bridge commutator bounds. The duration is the largest difference the two states can register on the allowed tests,
+
+$$
+\boxed{\tau_\Theta=
+\sup_{\substack{a=\operatorname{Re}(z_1V_1+z_2V_2)\\
+                L_\Theta^\vee(a)\leq1}}
+|(\varphi-\psi)(a)|.}
 $$
 
 <details class="ai-details" id="lapsego">
@@ -772,35 +786,36 @@ $$
 
 The derivative bound limits how much any admissible function can change between the endpoints. Accumulated proper time itself, $f(t)=\int_{t_1}^{t}N(u)\,du$, attains that bound. Relabeling the segment changes the lapse, the coordinate derivative and the endpoint labels together. The largest admissible difference stays the same.
 
-In this sense, the spectral distance has *already performed the integration*. For the positive one-dimensional metric $N(t)^2dt^2$, the classical Dirac operator gives $\lVert[D,f]\rVert=\sup_t |f'(t)|/N(t)$. Its unit commutator bound contains exactly the metric information that appears as the lapse in the integral. On the glued transition, $\lVert[\widetilde D_\Theta,a]\rVert\leq1$ plays the corresponding role. In the distinguished normal transition with trivial holonomy, the resulting metric separation is read as elapsed proper time. Its calculation requires no independent choice of lapse. The bridge supplies the further property required by the gravitational bracket: the bound itself is sensitive to the cross phase.
+In this sense, the spectral distance has *already performed the integration*. For the positive one-dimensional metric $N(t)^2dt^2$, the classical Dirac operator gives $\lVert[D,f]\rVert=\sup_t |f'(t)|/N(t)$. Its unit commutator bound contains exactly the metric information that appears as the lapse in the integral. On the glued transition, $L_\Theta^\vee(a)\leq1$ on the first modes plays the corresponding role. In the distinguished normal transition with trivial holonomy, the resulting metric separation is read as elapsed proper time. Its calculation requires no independent choice of lapse. The bridge supplies the further property required by the gravitational bracket: the bound itself is sensitive to the cross phase.
 
 </details>
 
-For the first mode, the construction gives explicit bounds of the form
+**Which of these distances can represent the duration of the transition?** The classical calculation gives a reason to ask for a particular value. To leading order the Poisson bracket is proportional to the time separation. Normalizing the proportionality constant to one, we require the measured duration to reproduce the same $\Theta$ that enters the exchange relation of the two generators.
 
 $$
-\frac{\sqrt{\Theta}}
-     {2|\sin(\pi\Theta)|}
-\leq
-\tau_\Theta
-\leq
-\frac{\sqrt{2}\sqrt{\Theta}}
-     {2|\sin(\pi\Theta)|}
+V_2V_1=e^{2\pi i\Theta}V_1V_2,
+\qquad
+\tau_\Theta=\Theta.
 $$
 
-in the relevant branch of the parameter range.
+This is the **quantization condition**. Whether any pair of states satisfies it is a question we can answer by calculating the distance.
 
-The important point is **not** that
+The phase determines $\Theta$ only modulo one. We take the magnitude of the principal exchange angle in units of $2\pi$, so $0<\Theta\leq1/2$. With the inverse bridge and $\mu=\sqrt{\Theta}$, the first-mode estimate is
 
 $$
-\tau_\Theta=\Theta
+\begin{gathered}
+c(\Theta)=\max\left\{1,\frac{2\sin(\pi\Theta)}{\sqrt{\Theta}}\right\},\\[3pt]
+\frac1{c(\Theta)}\leq\tau_\Theta\leq\frac2{c(\Theta)}.
+\end{gathered}
 $$
 
-as an exact algebraic identity for every value of the parameters. That would be an oversimplification.
+These bounds alone would leave the central question unanswered. Appendix E constructs endpoint states realizing **every** value between $1/c(\Theta)$ and $\sqrt{2}/c(\Theta)$ for $1/4\leq\Theta\leq1/2$. The line $\tau_\Theta=\Theta$ first meets the lower bound at $1/3$ and stays inside this attainable interval up to $1/2$. The selected endpoints therefore satisfy the equality exactly on the following interval of the principal branch.
 
-The important point is that the transition noncommutation and the transition metric distance are now parts of the **same constructed noncommutative geometry**. Through the bridge calibration, the cross deformation that characterizes the algebraic relation also controls the spectral distance across the transition.
+$$
+\boxed{\tau_\Theta=\Theta,\qquad \tfrac13\leq\Theta\leq\tfrac12.}
+$$
 
-The proposed temporal interpretation is therefore no longer an arbitrary relabeling of a deformation parameter.
+The smallest first-mode distance at unit contrast is approximately $0.331392$. Requiring the distance to reproduce the parameter of its own algebra gives a minimum of exactly $1/3$. For each admissible $\Theta$ the two contrasts are fixed up to interchange. The [discussion of the endpoint states](#reading-distance) explains what freedom remains.
 
 ## 9. What makes this spectral distance a candidate for physical time
 
@@ -1041,7 +1056,7 @@ The classical GR argument explains **why this particular architecture is sought*
 
 Once the quantum construction exists independently, one can then test whether the geometric quantities extracted from it possess the interpretation that motivated the axioms.
 
-Section 8 performs precisely this kind of internal check. The transition is built as an actual noncommutative spectral geometry, and its spectral distance is shown to depend on the same cross structure that defines the transition algebra.
+Section 8 performs precisely this kind of internal check. Given the exchange phase, the metric calculation determines a range of attainable distances. The question is whether that range contains the very $\Theta$ that entered the exchange relation. Appendix E constructs solutions and determines their first-mode contrasts.
 
 Thus the logical structure is closer to solving a coupled system,
 
@@ -1141,7 +1156,7 @@ Connes’ formula gives an intrinsic metric separation between states. To interp
 
 The Higgs-like bridge might suggest that this is already what happens in the almost-commutative Standard Model. There, the strength of the Higgs-dependent coupling in the finite Dirac operator determines the distance in a discrete **internal** direction. Varying the Higgs field changes that distance while the multiplication law of the algebra stays fixed. In particular, the distance does not measure a variable degree of noncommutation between generators on the two sheets. [Martinetti and Wulkenhaar, *Discrete Kaluza–Klein from scalar fluctuations in noncommutative geometry*](https://arxiv.org/abs/hep-th/0104108)
 
-In Tor.QG, the two sheets represent successive micro-spacetimes, and their timelike generators $V_1,V_2$ obey a mutual exchange relation with phase $e^{2\pi i\Theta}$. The bridge is built from those very generators. Consequently, the same phase enters the commutator bound in Connes’ distance formula. For the distinguished normal transition, this yields a proper duration whose metric value is sensitive to the noncommutation across the transition. **It is this link between elapsed time and the algebra of successive timelike processes that the classical GR bracket led us to seek.**
+In Tor.QG, the two sheets represent successive micro-spacetimes, and their timelike generators $V_1,V_2$ obey a mutual exchange relation with phase $e^{2\pi i\Theta}$. The bridge is built from those very generators. Consequently, the same phase enters the bound on the first-mode tests. For the distinguished normal transition, the quantization condition selects endpoints whose measured duration reproduces $\Theta$ exactly. **It is this link between elapsed time and the algebra of successive timelike processes that the classical GR bracket led us to seek.**
 
 ### Misreading 4: “The global NC torus is supposed to be one gigantic physical spacetime.”
 
@@ -1159,7 +1174,7 @@ It does **not** follow merely from this conceptual closure that Tor.QG is the co
 
 That requires additional questions: consistency of the complete dynamics, the classical limit, matter coupling, phenomenology, and ultimately confrontation with observation.
 
-Likewise, showing that the spectral transition distance is controlled by the cross deformation does not establish an exact identity between every deformation parameter and every physical proper-time observable in arbitrary circumstances. The specific spectral construction and its calibration determine the relation.
+For the elementary transition of §8, the equality $\tau_\Theta=\Theta$ is exact for the selected first-mode contrasts on $1/3\leq\Theta\leq1/2$. Appendix E establishes existence and fixes those contrasts up to interchange. Which full endpoint states the dynamics prepares remains open.
 
 These qualifications are important because they separate two different questions:
 
@@ -1331,6 +1346,8 @@ A_\theta .
 $$
 
 The NC torus is therefore not chosen because one first postulates that microscopic spacetime has toroidal topology. It is the algebra that emerges from the particular variables and Weyl relations produced by the Tor.QG quantization scheme.
+
+What physical value should a power such as $V^n$ represent? The probabilistic dynamics of §3.5 of *Foundations* supplies a strictly increasing sequence of allowed durations $a_k$, starting at $k=2$. We can therefore associate the positive powers with those levels in order, $V^n\leftrightarrow a_{n+1}$. The exponents form a uniform grid. The durations have unequal spacings, which vary little over a small relative range of large labels and eventually fall below macroscopic resolution. This gives the higher powers a physical interpretation without presupposing those values in the first distance calculation.
 
 This distinction becomes especially important when considering the formal commutative limit.
 
@@ -1742,7 +1759,7 @@ What if we quantize waves of the continuum field itself? For a compressible flui
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
-- [Revised and Expanded Foundations version](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing)
+- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) · [LaTeX source (ZIP)](https://drive.google.com/file/d/1GZLHyOXG-TiYpuaBn213lqM-StyYo2Yt/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
 - [Tor.QG II — Applications (preprint)](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing) — under review at *Classical and Quantum Gravity*, currently in the revision round.
 - [Mathematical-physics publications](../publications.qmd#mathematical-physics)
 
