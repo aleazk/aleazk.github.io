@@ -310,7 +310,7 @@ All five initial assessments raised the objection concerning the probability at 
 - [First reading · 27 October 2026 manuscript (PDF)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing) — the 151-page manuscript discussed in the original examples.
 - [Second reading · 30 December 2026, 10:42 AEST (PDF)](https://drive.google.com/file/d/15cHaAaQnj_SeJMt-X4R1qamEDyuxrwGY/view?usp=drivesdk) — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
 - [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
-- [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) · [LaTeX source (ZIP)](https://drive.google.com/file/d/1GZLHyOXG-TiYpuaBn213lqM-StyYo2Yt/view?usp=drivesdk) — the 155-page revision following both readings. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
+- [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) — the 155-page revision following both readings. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
 
 ### What would constitute a serious objection?
 
@@ -1759,7 +1759,7 @@ What if we quantize waves of the continuum field itself? For a compressible flui
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
-- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) · [LaTeX source (ZIP)](https://drive.google.com/file/d/1GZLHyOXG-TiYpuaBn213lqM-StyYo2Yt/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
+- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
 - [Tor.QG II — Applications (preprint)](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing) — under review at *Classical and Quantum Gravity*, currently in the revision round.
 - [Mathematical-physics publications](../publications.qmd#mathematical-physics)
 
