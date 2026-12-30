@@ -65,13 +65,15 @@ Given the length and multidisciplinary character of the Foundations paper, I exp
 
 I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
 
-For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b33a8d0-ac10-83ec-a8a1-b89d180cc1d5?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
+For transparency, I am sharing the [original discussion with ChatGPT](https://chatgpt.com/share/6b33a8d0-ac10-83ec-a8a1-b89d180cc1d5?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
 
 These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
 
 However, a recurring difficulty also became apparent. An agent would examine a result under a substantially more general interpretation than the one intended, produce a perfectly legitimate counterexample under that interpretation, and occasionally draw disproportionately severe conclusions concerning the physical soundness of the proposal.
 
 In several instances, a very short clarification of the physical setup substantially changed the assessment. Sometimes the relevant restriction was already present in the paper. Sometimes it was implicit in the construction. In other cases, the discussion revealed that I had indeed failed to express it adequately.
+
+I have kept the original discussion and added follow-ups in examples 1, 4 and 7. The [account of the second round](#foundations-readings) follows the examples.
 
 The following are some particularly instructive examples.
 
@@ -97,6 +99,10 @@ The scalar causal propagator then has a natural place in this reduced classical 
 The paper explicitly introduces the restriction to a fixed causal structure and explains the heuristic character of this part of the construction. However, its subsequent references to the full vacuum solution space make the stronger interpretation understandable. The distinction between restricting the dynamical problem before variation and restricting the solutions of the complete field equations needs to be made considerably clearer.
 
 The physical question is whether this deliberately impoverished classical model retains useful information about the quantum structure of spacetime. Establishing that the conformal factor constitutes an independent gravitational radiation mode of vacuum GR was never my objective.
+
+**A point of notation with physical consequences.** In the second round, two readers noticed that I had clarified which equations I was imposing, while still using the notation for a tangent space to the vacuum solution space in §11.1. Their question was quite precise. If I apply the scalar causal propagator to a source, is the resulting metric perturbation tangent to a family of vacuum solutions?
+
+In general, no. The scalar $\varphi$ satisfies the reduced wave equation at fixed causal structure. The associated metric perturbation $\varphi g_{ab}$ need not satisfy all the linearized vacuum Einstein equations. This is the sense in which the model is **partially off shell** with respect to vacuum GR. I have made this explicit on p. 89 of the latest manuscript.
 
 </details>
 
@@ -190,6 +196,18 @@ The agents also uncovered a genuine normalization error in the Fourier-mode esti
 
 What survives is the possibility of obtaining the proposed elementary time scale from this particularly simple noncommutative geometric measurement. Establishing a unique physical prescription for the endpoint states, or extending the result to a more general spectral geometry, remains a separate problem.
 
+**Can the clock actually read the events of §3?** In the second round, three readers asked what happens if one uses the states immediately before and after the quantum jump as the endpoints in §8.8. With the lifts of Appendix E, the contrast for each projector $p_i$ of trace $s>0$ satisfies
+
+$$
+d_i=\frac{|\tau(p_iV_i)|}{s}\leq\frac{\sin(\pi s)}{\pi s}<1.
+$$
+
+One can see why by concentrating all the available weight in a single arc of the temporal circle. Even in this most favourable case, one is still averaging over a finite range of phases. The modulus of the average falls short of one.
+
+The objection is correct at every positive $s$. But the upper bound itself suggests a question. **What is physically getting smaller as $s\to0$?** If it were the duration of the elementary process, we would be defeating the very purpose of the construction. In Appendix H it is the fraction of each sheet occupied by the event. I explain the distinction in [example 7](#reading-projectors) below.
+
+The restriction to the first modes remains essential. Two readers showed that, with the same endpoints and effective seminorm, allowing all harmonics gives a distance strictly larger than $\Theta$ on the interval considered. What determines the modes resolved by the physical clock remains an open question.
+
 </details>
 
 <details class="ai-details" id="reading-extinction">
@@ -263,7 +281,27 @@ Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. For 
 
 The opening of §3 and the derivation in §3.1.1 therefore both need revision. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
 
+**Can the very same transition give us both the probability and the duration?** This was the question that remained after the second round of readings. The difficulty in [example 4](#reading-distance) arises precisely because §3 now tells us what the states on either side of the jump are.
+
+Think of the initial and final spatial cross-sections of a classical worldsheet. Each can have zero two-dimensional area, even when a finite proper time separates them. This suggests keeping the two micro-spacetimes fixed and localizing the events that delimit the transition.
+
+In Appendix H I allow myself one further choice. I take the whole sheets as the parent events. Where §3 takes the largest available pair of equal-trace subprojections, here I select a smaller pair of trace $s=1/N$ each. On the final sheet I concentrate the event in a single narrow arc. On the initial sheet I place a fraction $r$ of its weight near one phase and distribute the remainder over many small, equally spaced arcs. Figure 25 shows how the total width can shrink while part of the normalized distribution remains uniform in the limit.
+
+At each finite $N$ I first normalize the initial state and calculate the jump. I then use the states on the two sides of **that same jump** to calculate the distance. As $N$ increases, they approach the two endpoints of Appendix E. For $1/3\leq\Theta\leq1/2$ and the choice $r=r_\Theta$ made there, the first-mode duration tends to $\Theta$, while the probability conditional on preparing the active event is $1-e^{-\gamma t}$ at every $N$.
+
+There is a useful check on this interpretation. If I prepare the whole source sheet uniformly instead, the probability of this particular jump is $(1-e^{-\gamma t})/N$ and tends to zero. The sheet areas and the elementary interval of proper time remain fixed throughout. Appendix H establishes that such preparations exist. Why the dynamics should select one remains open.
+
 </details>
+
+### Which version did the agents read? {#foundations-readings}
+
+I repeated the experiment with six fresh agents, giving each one the same question as its counterpart in the first round. One question asked for an explanation and five asked for an assessment. The agents received the paper without our previous discussion or the earlier answers. They could see some profile and project information, so the exercise was only partially blinded.
+
+All five initial assessments raised the objection concerning the probability at $t=0$. All five in the second round accepted the revised first-jump calculation under its stated assumptions. Three then asked whether the same states could serve as the endpoints of the clock. It was in trying to answer this question that I developed Appendix H. Other objections persisted, particularly those concerning the area normalization and the smooth curvature limit.
+
+- [First reading · 27 October 2026 manuscript (PDF)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing) — the 151-page manuscript discussed in the original examples.
+- **Second reading · 30 December 2026, 10:42 AEST** — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
+- **After the discussion · 30 December 2026, 13:34 AEST** — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
 
 ### What would constitute a serious objection?
 
