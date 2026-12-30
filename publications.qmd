@@ -22,7 +22,7 @@ This list contains peer-reviewed publications, accepted work, and research prepr
 
 <div class="pub-summary">A background-independent quantum-spacetime framework based on noncommutative tori with spectral data, discrete causal structure, local activation dynamics, Markovian branching, and covariant gravitational variables. -. Note: the expanded version is work in progress, it also contains a *corrigendum* of the published version (the right-covariant gauge argument in section 3.2.3 has a flaw and has been replaced by a different and simpler one in the expanded version; this *corrigendum* will be submitted to the journal in the future). 30-Sep-26 .-</div>
 
-<div class="pub-links"><a href="https://doi.org/10.1088/1361-6382/ae85a6">Journal</a><a href="https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing">Revised and Expanded version</a></div>
+<div class="pub-links"><a href="https://doi.org/10.1088/1361-6382/ae85a6">Journal</a><a href="https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk">Revised and Expanded version</a><a href="https://drive.google.com/file/d/1GZLHyOXG-TiYpuaBn213lqM-StyYo2Yt/view?usp=drivesdk">LaTeX source (ZIP)</a></div>
 
 <div class="project-note">
 <strong>Before reading Tor.QG, especially with AI</strong><br>
