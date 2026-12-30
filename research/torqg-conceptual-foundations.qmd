@@ -65,7 +65,7 @@ Given the length and multidisciplinary character of the Foundations paper, I exp
 
 I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
 
-For transparency, I am sharing the [original discussion with ChatGPT](https://chatgpt.com/share/6b33a8d0-ac10-83ec-a8a1-b89d180cc1d5?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
+For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b34823b-71dc-83ec-b50d-c0ba11aadbc2?ogimg=plain), including the original prompts, the agents’ objections, my replies and the proposed corrections.
 
 These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
 
@@ -300,8 +300,8 @@ I repeated the experiment with six fresh agents, giving each one the same questi
 All five initial assessments raised the objection concerning the probability at $t=0$. All five in the second round accepted the revised first-jump calculation under its stated assumptions. Three then asked whether the same states could serve as the endpoints of the clock. It was in trying to answer this question that I developed Appendix H. Other objections persisted, particularly those concerning the area normalization and the smooth curvature limit.
 
 - [First reading · 27 October 2026 manuscript (PDF)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing) — the 151-page manuscript discussed in the original examples.
-- **Second reading · 30 December 2026, 10:42 AEST** — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
-- **After the discussion · 30 December 2026, 13:34 AEST** — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
+- [Second reading · 30 December 2026, 10:42 AEST (PDF)](https://drive.google.com/file/d/15cHaAaQnj_SeJMt-X4R1qamEDyuxrwGY/view?usp=drivesdk) — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
+- [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
 
 ### What would constitute a serious objection?
 
