@@ -67,7 +67,9 @@ Given the length and multidisciplinary character of the Foundations paper, I exp
 
 I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
 
-For transparency, I am sharing the [full conversation with ChatGPT](https://chatgpt.com/share/6b34a25a-0f9c-83ec-b8a4-63d57519b71f?ogimg=plain), including the original prompts, the agents’ objections, my replies and the subsequent revisions.
+For transparency, I am sharing the [discussion of the first two readings](https://chatgpt.com/share/6b34a25a-0f9c-83ec-b8a4-63d57519b71f?ogimg=plain), including the original prompts, the agents’ objections, my replies and the subsequent revisions.
+
+The [continuation of the discussion](https://chatgpt.com/share/6b34c52d-7f18-83ec-b31e-c5234008aebc?ogimg=plain) follows a question about the clock. If the two micro-spacetimes each last one third of a unit of time, can we measure two thirds directly between the outer endpoints of the same jump? I work through this case in [the revised manuscript](#foundations-readings).
 
 These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
 
@@ -104,7 +106,7 @@ The physical question is whether this deliberately impoverished classical model 
 
 **A point of notation with physical consequences.** In the second round, two readers noticed that I had clarified which equations I was imposing, while still using the notation for a tangent space to the vacuum solution space in §11.1. Their question was quite precise. If I apply the scalar causal propagator to a source, is the resulting metric perturbation tangent to a family of vacuum solutions?
 
-In general, no. The scalar $\varphi$ satisfies the reduced wave equation at fixed causal structure. The associated metric perturbation $\varphi g_{ab}$ need not satisfy all the linearized vacuum Einstein equations. This is the sense in which the model is **partially off shell** with respect to vacuum GR. I have made this explicit on p. 89 of the latest manuscript.
+In general, no. The scalar $\varphi$ satisfies the reduced wave equation at fixed causal structure. The associated metric perturbation $\varphi g_{ab}$ need not satisfy all the linearized vacuum Einstein equations. This is the sense in which the model is **partially off shell** with respect to vacuum GR. I have made this explicit in §11.1 of the revised manuscript.
 
 </details>
 
@@ -196,7 +198,9 @@ The agents also uncovered a genuine normalization error in the Fourier-mode esti
 
 **Are the states chosen by hand to obtain the identity?** The classical bracket gives us the relation we want to quantize. Once its proportionality constant is normalized to one, we require $\tau_\Theta=\Theta$. What I had to establish was that a quantum system satisfying this requirement exists.
 
-Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$, inclusive. The latest revision goes further. Among all pairs at unit contrast, the equality fixes the two numbers $\{d_1,d_2\}=\{1,r_\Theta\}$ uniquely up to interchange. This leaves freedom in the full states. Appendix H shows how one such pair arises from localized jumps.
+Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$, inclusive. On this principal branch, among all pairs at unit contrast, the equality fixes the two numbers $\{d_1,d_2\}=\{1,r_\Theta\}$ uniquely up to interchange. This leaves freedom in the full states. Appendix H shows how one such pair arises from localized jumps.
+
+**Does the minimum refer to one piece of the curve or to the whole transition?** In the calculation just described I measure the whole transition. To ask the same question of either piece, I have to use its own pair of generators. The distinction matters when comparing durations. Appendix E.4 now gives [an example with two equal sheets](#two-equal-sheets) in which we can make all three measurements. The two individual readings leave a free parameter in the states. Measuring the whole transition fixes it.
 
 **Can the clock actually read the events of §3?** In the second round, three readers asked what happens if one uses the states immediately before and after the quantum jump as the endpoints in §8.8. With the lifts of Appendix E, the contrast for each projector $p_i$ of trace $s>0$ satisfies
 
@@ -208,7 +212,7 @@ One can see why by concentrating all the available weight in a single arc of the
 
 The objection is correct at every positive $s$. But the upper bound itself suggests a question. **What is physically getting smaller as $s\to0$?** If it were the duration of the elementary process, we would be defeating the very purpose of the construction. In Appendix H it is the fraction of each sheet occupied by the event. I explain the distinction in [example 7](#reading-projectors) below.
 
-**Why stop at the first modes?** Two readers showed that allowing all harmonics increases the distance beyond $\Theta$ for the same endpoints and effective seminorm on the interval considered. The latest revision gives a simple example. At $\Theta=1/3$, adding just the third harmonic allows the test
+**Why stop at the first modes?** Two readers showed that allowing all harmonics increases the distance beyond $\Theta$ for the same endpoints and effective seminorm on the interval considered. Appendix E gives a simple example. At $\Theta=1/3$, adding just the third harmonic allows the test
 
 $$
 a=\tfrac13\operatorname{Re}V_1+\tfrac16\operatorname{Re}(V_1^3).
@@ -289,17 +293,27 @@ $$
 
 Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. For unequal trace weights $a$ and $b$, the fraction of the uniformly prepared source $\Pi_2/b$ that can participate is $\min\{a,b\}/b$, as in the original formula. Neither result requires orthogonality of the two geometric projectors.
 
-The opening of §3 and the derivation in §3.1.1 therefore both need revision. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
+I revised both the opening of §3 and the derivation in §3.1.1 accordingly. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
 
 **Can the very same transition give us both the probability and the duration?** This was the question that remained after the second round of readings. The difficulty in [example 4](#reading-distance) arises precisely because §3 now tells us what the states on either side of the jump are.
 
 Think of the initial and final spatial cross-sections of a classical worldsheet. Each can have zero two-dimensional area, even when a finite proper time separates them. This suggests keeping the two micro-spacetimes fixed and localizing the events that delimit the transition.
 
-In Appendix H I allow myself one further choice. I take the whole sheets as the parent events. Where §3 takes the largest available pair of equal-trace subprojections, here I select a smaller pair of trace $s=1/N$ each. On the final sheet I concentrate the event in a single narrow arc. On the initial sheet I place a fraction $r$ of its weight near one phase and distribute the remainder over many small, equally spaced arcs. Figure 25 shows how the total width can shrink while part of the normalized distribution remains uniform in the limit.
+In §§H.1–H.6, with irrational sheet parameters, I allow myself one further choice. I take the whole sheets as the parent events. Where §3 takes the largest available pair of equal-trace subprojections, here I select a smaller pair of trace $s=1/N$ each. On the final sheet I concentrate the event in a single narrow arc. On the initial sheet I place a fraction $r$ of its weight near one phase and distribute the remainder over many small, equally spaced arcs. Figure 25 shows how the total width can shrink while part of the normalized distribution remains uniform in the limit.
 
 At each finite $N$ I first normalize the initial state and calculate the jump. I then use the states on the two sides of **that same jump** to calculate the distance. As $N$ increases, they approach the two endpoints of Appendix E. For $1/3\leq\Theta\leq1/2$ and the choice $r=r_\Theta$ made there, the first-mode duration tends to $\Theta$, while the probability conditional on preparing the active event is $1-e^{-\gamma t}$ at every $N$.
 
 There is a useful check on this interpretation. If I prepare the whole source sheet uniformly instead, the probability of this particular jump is $(1-e^{-\gamma t})/N$ and tends to zero. The sheet areas and the elementary interval of proper time remain fixed throughout. Appendix H establishes that such preparations exist. Why the dynamics should select one remains open.
+
+**What changes when both sheets have parameter $1/3$?** The earlier argument used irrational sheet parameters. Here $V_1^3$ and $V_2^3$ commute with every generator of the four-torus. A jump within this algebra has to preserve the weight in each sector distinguished by these quantities. Two windows of equal total weight can occupy different sectors.
+
+In Appendix H.7 I keep the part of each window compatible with the other one. The exchange relation rotates a window by a third of a turn. By arranging the windows so that their three rotated copies are disjoint, I can write the jump operator down explicitly,
+
+$$
+w_N=\sqrt{3}\,p_1p_2.
+$$
+
+The windows $p_i$ occupy a fraction $1/N$ of their respective sheets. Each of the two active projections has weight $3/N^2$ in the joint algebra. When I normalize and restrict each state to its own sheet, the extra factor cancels. I recover the same endpoint measurements and, conditional on preparing the active source, the same probability $1-e^{-\gamma t}$. The distinction matters if I start with the whole source sheet uniformly prepared. In that case the probability of this particular jump is $(3/N^2)(1-e^{-\gamma t})$.
 
 </details>
 
@@ -313,6 +327,7 @@ All five initial assessments raised the objection concerning the probability at 
 - [Second reading · 30 December 2026, 10:42 AEST (PDF)](https://drive.google.com/file/d/15cHaAaQnj_SeJMt-X4R1qamEDyuxrwGY/view?usp=drivesdk) — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
 - [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
 - [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) — the 155-page revision following both readings. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
+- [Two equal sheets and one jump · 30 December 2026, 18:53 AEST (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) — 159 pages. Section 8.8 presents the three readings. Appendix E.4 (pp. 142–143) calculates them, and Appendix H.7 (pp. 152–153) constructs the jump. This revision followed both experiments.
 
 ### What would constitute a serious objection?
 
@@ -802,7 +817,7 @@ $$
 
 This is the **quantization condition**. Whether any pair of states satisfies it is a question we can answer by calculating the distance.
 
-The phase determines $\Theta$ only modulo one. We take the magnitude of the principal exchange angle in units of $2\pi$, so $0<\Theta\leq1/2$. With the inverse bridge and $\mu=\sqrt{\Theta}$, the first-mode estimate is
+The phase determines $\Theta$ only modulo one. We first take the magnitude of the principal exchange angle in units of $2\pi$, so $0<\Theta\leq1/2$. With the inverse bridge and $\mu=\sqrt{\Theta}$, the first-mode estimate is
 
 $$
 \begin{gathered}
@@ -817,7 +832,30 @@ $$
 \boxed{\tau_\Theta=\Theta,\qquad \tfrac13\leq\Theta\leq\tfrac12.}
 $$
 
-The smallest first-mode distance at unit contrast is approximately $0.331392$. Requiring the distance to reproduce the parameter of its own algebra gives a minimum of exactly $1/3$. For each admissible $\Theta$ the two contrasts are fixed up to interchange. The [discussion of the endpoint states](#reading-distance) explains what freedom remains.
+On this branch the smallest first-mode distance at unit contrast is approximately $0.331392$. Requiring the distance to reproduce the parameter of its own algebra gives a minimum of exactly $1/3$. For each admissible $\Theta$ the two contrasts are fixed up to interchange. The <a href="#reading-distance" onclick="document.getElementById('reading-distance').open = true">discussion of the endpoint states</a> explains what freedom remains.
+
+### Can one jump have two constituent durations? {#two-equal-sheets}
+
+Suppose I follow the curve from $A$ to $C$, crossing from sheet 2 to sheet 1 at $B$. I can measure each piece separately. I can also ignore the mark at $B$ and measure directly from $A$ to $C$. Classically, in the setting considered here, the two answers must agree. Can we realize that agreement in the quantum system?
+
+The phase alone leaves an ambiguity. Two pieces of duration $1/3$ give a positive sum of $2/3$, but
+
+$$
+e^{2\pi i(2/3)}=e^{-2\pi i/3}.
+$$
+
+The principal angle therefore has magnitude $1/3$ of a turn. For this example I use the extra information supplied by the ordered curve and take the positive sum $2/3$ in the metric prescription $\mu^2=\Theta$.
+
+On each sheet I use the spatial generator $U$ and that sheet’s temporal generator $V_i$. The two individual bridges $B_i=UV_i^*$ are related to the bridge for the whole transition by $B_1^*B_2=V_1V_2^*$. Appendix E.4 calculates the three distances on the same states and finds
+
+$$
+\begin{aligned}
+d^{(2)}(A,B)&=d^{(1)}(B,C)=\tfrac13,\\
+\tau_\Theta(A,C)&=\tfrac23.
+\end{aligned}
+$$
+
+The second line comes from a separate calculation using both temporal generators. Requiring this reading to agree with the sum fixes the remaining contrast, $r_*\simeq0.930876$. The mark $B$ divides the geometric calculation into two pieces. The <a href="#reading-projectors" onclick="document.getElementById('reading-projectors').open = true">probabilistic calculation</a> still involves just one jump from $A$ to $C$.
 
 ## 9. What makes this spectral distance a candidate for physical time
 
@@ -1058,7 +1096,7 @@ The classical GR argument explains **why this particular architecture is sought*
 
 Once the quantum construction exists independently, one can then test whether the geometric quantities extracted from it possess the interpretation that motivated the axioms.
 
-Section 8 performs precisely this kind of internal check. Given the exchange phase, the metric calculation determines a range of attainable distances. The question is whether that range contains the very $\Theta$ that entered the exchange relation. Appendix E constructs solutions and determines their first-mode contrasts.
+Section 8 performs precisely this kind of internal check. Given the exchange phase and a choice of duration representative, the metric calculation determines a range of attainable distances. The question is whether that range contains the very $\Theta$ that entered the exchange relation. Appendix E constructs solutions and determines their first-mode contrasts.
 
 Thus the logical structure is closer to solving a coupled system,
 
@@ -1176,7 +1214,7 @@ It does **not** follow merely from this conceptual closure that Tor.QG is the co
 
 That requires additional questions: consistency of the complete dynamics, the classical limit, matter coupling, phenomenology, and ultimately confrontation with observation.
 
-For the elementary transition of §8, the equality $\tau_\Theta=\Theta$ is exact for the selected first-mode contrasts on $1/3\leq\Theta\leq1/2$. Appendix E establishes existence and fixes those contrasts up to interchange. Which full endpoint states the dynamics prepares remains open.
+For the elementary transition of §8, the equality $\tau_\Theta=\Theta$ is exact for the selected first-mode contrasts on $1/3\leq\Theta\leq1/2$. Appendix E establishes existence and fixes those contrasts up to interchange. Appendix E.4 also establishes the equality for the positive sum $1/3+1/3=2/3$. Appendix H.7 gives one preparation of the corresponding endpoints. How the dynamics would select the full states remains open.
 
 These qualifications are important because they separate two different questions:
 
@@ -1761,7 +1799,7 @@ What if we quantize waves of the continuum field itself? For a compressible flui
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
-- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
+- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
 - [Tor.QG II — Applications (preprint)](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing) — under review at *Classical and Quantum Gravity*, currently in the revision round.
 - [Mathematical-physics publications](../publications.qmd#mathematical-physics)
 
