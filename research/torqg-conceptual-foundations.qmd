@@ -49,355 +49,151 @@ This is the point that most easily gets lost when Tor.QG is interpreted using de
 
 ### Why simplify so drastically?
 
-Part of my motivation for developing Tor.QG came from my own experience studying other approaches to quantum gravity, particularly Loop Quantum Gravity, and encountering the extraordinary conceptual and mathematical difficulties associated with the implementation of the dynamics, for instance through the Hamiltonian or Master Constraint programmes.
+While studying the Hamiltonian and Master Constraint programmes in Loop Quantum Gravity, I kept coming back to a question. **How much of the classical theory could I set aside and still learn something about an elementary quantum process?**
 
-I became increasingly interested in exploring a different strategy. How much of the original physical and mathematical structure could one discard while retaining enough of it to obtain physically meaningful information about quantum spacetime?
+There may be a physical reason to simplify this far. Following a single element of pressureless dust, we can recover the mechanics of a particle from a continuum theory. If Einstein’s equations describe the collective behaviour of many constituents, what might they still tell us about the propagation of one of them? In Tor.QG I follow an infinitesimal spatial segment through time and study the Poisson brackets of geometric quantities on the sheet it sweeps out. I develop the <a href="#fundamental-constituent" onclick="document.getElementById('fundamental-constituent').open = true">analogy with dust</a> at the end of this page.
 
-Throughout the development of Tor.QG, I have deliberately chosen particularly simple mathematical realizations, restricted classes of configurations, effective dynamical laws and, whenever possible, the simplest available solutions to the problems encountered. Even with these simplifications, obtaining a reasonably coherent physical picture proved considerably difficult.
+The risk is that I have discarded something essential. A particularly useful criticism would identify a specific step where the proposed mechanism needs a degree of freedom I have set aside.
 
-There may also be a physical reason why some of these simplifications are necessary. As I explain in <a href="#fundamental-constituent" onclick="document.getElementById('fundamental-constituent').open = true">the final box of the epilogue</a>, by following a single infinitesimal element of pressureless dust we can recover the mechanics of a particle from the continuum theory. If the Einstein field equations describe the collective behaviour of an emerging aggregate, what information might they still retain about the propagation of a single constituent? In Tor.QG I follow an infinitesimal spatial segment through time and examine the Poisson brackets of geometric quantities on the sheet it sweeps out. If one takes this analogy seriously, isolating that information may require setting aside precisely those features of the dynamics that arise only collectively.
+### Reading Foundations with an AI assistant {#foundations-readings}
 
-There is, of course, a genuine risk of discarding too much. Exploring where this happens is itself an important part of the research programme. My expectation is that more general treatments will introduce corrections to several of the results presented here, while potentially retaining much of the underlying physical picture.
+**Before accepting a counterexample, check which physical question the calculation answers.** A counterexample can expose a genuine error, as happened with the transition probability. It can also show why a restriction matters, as happened with the conformal factor.
 
-### A warning concerning AI-assisted readings
+I put *Foundations* through an informal review and revision cycle. I used six prompts, one asking for an explanation and five asking for assessments. Each fresh agent received one prompt and a copy of the paper, without the preceding discussion or earlier answers. Some profile and project information was visible, so the exercise was only partially blinded.
 
-Given the length and multidisciplinary character of the Foundations paper, I expect many prospective readers to first submit it to an AI agent for an explanation or critical assessment.
+I checked the objections against the calculations, revised the manuscript and used the same prompts with fresh readers to see which objections survived. The final manuscript incorporates the resulting corrections and has not itself been through this review.
 
-**I strongly recommend exercising some care when doing so.**
+[Original PDF (27 Oct 2026)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=drivesdk) · [Revised PDF (30 Dec 2026, 21:57 AEST)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) · [Review discussion](https://chatgpt.com/share/6b34fc47-1e94-83ec-849d-59de8fa245a9?ogimg=plain)
 
-I have conducted an informal experiment involving several independent AI agents, initially given the Foundations paper without access to the preceding scientific discussions surrounding its development. The prompts ranged from ordinary requests for an explanation to explicitly critical referee-style assessments. Further rounds involved independent examinations of the objections raised, possible corrections and their mutual consistency.
+### Eight questions raised by the review
 
-For transparency, I am sharing the [discussion of the first two readings](https://chatgpt.com/share/6b34a25a-0f9c-83ec-b8a4-63d57519b71f?ogimg=plain), including the original prompts, the agents’ objections, my replies and the subsequent revisions.
-
-The [continuation of the discussion](https://chatgpt.com/share/6b34c52d-7f18-83ec-b31e-c5234008aebc?ogimg=plain) follows a question about the clock. If the two micro-spacetimes each last one third of a unit of time, can we measure two thirds directly between the outer endpoints of the same jump? I work through this case in [the revised manuscript](#foundations-readings).
-
-These experiments proved extremely useful. Several genuine mathematical errors and ambiguities were identified, some of which had escaped my attention.
-
-However, a recurring difficulty also became apparent. An agent would examine a result under a substantially more general interpretation than the one intended, produce a perfectly legitimate counterexample under that interpretation, and occasionally draw disproportionately severe conclusions concerning the physical soundness of the proposal.
-
-In several instances, a very short clarification of the physical setup substantially changed the assessment. Sometimes the relevant restriction was already present in the paper. Sometimes it was implicit in the construction. In other cases, the discussion revealed that I had indeed failed to express it adequately.
-
-I have kept the original discussion and added follow-ups in examples 1, 4, 6 and 7. [Example 8](#reading-yang-mills) arose in the third round. The [reading history](#foundations-readings) identifies the manuscript used in each round.
-
-The following are some particularly instructive examples.
+Section numbers refer to the revised *Foundations* paper unless indicated otherwise.
 
 <details class="ai-details" id="reading-conformal">
-<summary><span>1.</span> The conformal degree of freedom and Einstein's field equations</summary>
+<summary><span>1.</span> Does the conformal perturbation satisfy the vacuum Einstein equations?</summary>
 
-*Foundations, §11 and Appendix G*
+*§11 and Appendix G*
 
-Several agents independently identified what initially appeared to be a fundamental obstruction to the classical reasoning motivating Tor.QG.
+Several readers imposed all the linearized vacuum equations on a purely conformal perturbation. Even in flat spacetime, the tensor equations then rule out the freely propagating scalar waves used in my argument.
 
-They considered a purely conformal metric perturbation and imposed the complete set of linearized vacuum Einstein equations. They correctly observed that, even in Minkowski spacetime, the remaining tensor equations impose additional restrictions beyond the scalar wave equation obtained by taking the trace. These restrictions eliminate the freely propagating conformal perturbations employed in the subsequent argument.
+I choose the causal structure freely, hold it fixed and retain only the equation for the conformal factor. In the linearized calculation this gives $\Box_g\varphi=0$. The corresponding perturbation $\varphi g_{ab}$ need not be tangent to a family of vacuum solutions.
 
-**My clarification was that I was deliberately freezing the causal degrees of freedom and studying the dynamics of the conformal factor alone, allowing an arbitrary fixed causal structure.** I was consequently leaving aside the equations associated with variations of the frozen degrees of freedom.
-
-Once this distinction is made, the intended calculation admits a particularly simple formulation. Restrict the metric variations to conformal variations from the outset. The resulting vacuum equation is $R=0$, whose linearization under the normalized conformal perturbation gives precisely
-
-$$
-\Box_g\varphi=0.
-$$
-
-The scalar causal propagator then has a natural place in this reduced classical problem.
-
-The paper explicitly introduces the restriction to a fixed causal structure and explains the heuristic character of this part of the construction. However, its subsequent references to the full vacuum solution space make the stronger interpretation understandable. The distinction between restricting the dynamical problem before variation and restricting the solutions of the complete field equations needs to be made considerably clearer.
-
-The physical question is whether this deliberately impoverished classical model retains useful information about the quantum structure of spacetime. Establishing that the conformal factor constitutes an independent gravitational radiation mode of vacuum GR was never my objective.
-
-**A point of notation with physical consequences.** In the second round, two readers noticed that I had clarified which equations I was imposing, while still using the notation for a tangent space to the vacuum solution space in §11.1. Their question was quite precise. If I apply the scalar causal propagator to a source, is the resulting metric perturbation tangent to a family of vacuum solutions?
-
-In general, no. The scalar $\varphi$ satisfies the reduced wave equation at fixed causal structure. The associated metric perturbation $\varphi g_{ab}$ need not satisfy all the linearized vacuum Einstein equations. This is the sense in which the model is **partially off shell** with respect to vacuum GR. I have made this explicit in §11.1 of the revised manuscript.
+The original notation obscured this distinction. Section 11.1 now makes explicit that the model is **partially off shell** with respect to vacuum GR. The question is how much information about an elementary sheet survives this reduction.
 
 </details>
 
 <details class="ai-details" id="reading-generators">
-<summary><span>2.</span> Can a change of generators eliminate the causal relations?</summary>
+<summary><span>2.</span> Can a change of generators remove a causal relation?</summary>
 
-*Foundations, §2 and Appendix A*
+*§§2.1–2.3*
 
-One agent constructed an interesting change of generators of the ambient noncommutative torus under which the off-diagonal terms representing a particular causal coupling disappear.
+A reader removed a cross term from the noncommutation matrix by mixing generators from different sheets. Does this undo the coupling between the original two micro-spacetimes?
 
-Taken at face value, this suggests that the causal relations of the theory might be mere artifacts of an arbitrary choice of algebraic presentation.
+Definition 2 specifies each sheet by its embedding in the larger algebra and by its geometry. Mixing the generators changes which subsystems we are comparing. The original pair remains coupled.
 
-The calculation implicitly tests whether the coupling can be recovered from the abstract ambient algebra alone, independently of the identification of its physical subsystems.
-
-**The relevant clarification is that the individual micro-spacetimes are specified as particular embedded subalgebras, with distinguished spatial and temporal generators.**
-
-The elimination of the coupling in the example involves mixing generators belonging to different micro-spacetimes. Consequently, the new decomposition describes different candidate subsystems. It does not establish that the originally specified physical processes have ceased to be coupled.
-
-The embedding is already explicitly included among the data of a micro-spacetime in Definition 2. What deserves further clarification is which transformations preserve the physical configuration and how the family of physical sheets is selected before establishing their mutual causal relations.
+Checking the geometric part of this same definition exposed an error. With $h_x$ constant on a sheet, $D_{h_x}=e^{-h_x}D$, so the normalized area is $e^{2h_x}$. I corrected the area formula and (T2) to give $\theta(x)=\sqrt{\operatorname{Area}(x)}=e^{h_x}$.
 
 </details>
 
 <details class="ai-details" id="reading-durations">
-<summary><span>3.</span> Does the transition probability really imply discrete durations?</summary>
+<summary><span>3.</span> Does the transition probability alone imply discrete durations?</summary>
 
-*Foundations, §§3.5 and 6.9*
+*§§3.5 and 6.9*
 
-Two closely related objections arose here.
-
-First, the agents observed that an ordinary branching process can be probabilistically normalized for arbitrary values of the sheet areas. Consequently, normalization of such a process cannot, by itself, produce a discrete area spectrum.
-
-This is correct. The normalization used to obtain the effective spectrum concerns a particular auxiliary experiment involving a finite collection of mutually exclusive alternatives originating from a common source. In its simplest homogeneous realization, the additional condition is
+No. An ordinary branching process can be normalized for continuously varying areas. I impose a further physical condition. In an auxiliary experiment, $k$ mutually exclusive developments from a common source exhaust the possibilities. For equal areas and equal weights this requires
 
 $$
-k\left(1-e^{-1/A_k}\right)=1.
+k\left(1-e^{-1/A_k}\right)=1,\qquad k\geq 2.
 $$
 
-The distinction between this prescription and the physical branching process is already explicit in §3.5. Several agents recognized it themselves. The remaining question concerns the physical justification of the prescription.
-
-Second, the agents observed that specifying a discrete area $A$ still allows continuously many combinations of spatial length and temporal duration satisfying
-
-$$
-\ell_s\ell_t=A.
-$$
-
-Again, this is correct.
-
-**The intended construction selects the minimum admissible temporal duration associated with each area.** Under the Lorentzian restriction employed in the paper, this gives
-
-$$
-\ell_t^{\min}=\sqrt A.
-$$
-
-Section 6.9 explicitly discusses isotropy, the freedom to choose one of the two lengths, and the subsequent collection of the minimum values. The transition from these minima to the elementary duration spectrum could nevertheless be stated more carefully.
-
-Allowing more general sheet shapes is entirely compatible with investigating these distinguished elementary scales. Indeed, more general configurations become important in the Applications paper.
+Even then, many pairs of lengths can give the same area $\ell_s\ell_t=A_k$. The Lorentzian restriction gives $\ell_t\geq\sqrt{A_k}$. I collect the **minimum** at each allowed area to obtain the elementary durations. The physical justification of the additional normalization remains open.
 
 </details>
 
 <details class="ai-details" id="reading-distance">
-<summary><span>4.</span> The noncommutative distance and the minimum quantum duration</summary>
+<summary><span>4.</span> Which distances have a positive minimum?</summary>
 
-*Foundations, §§8.4–8.8 and Appendices E and H*
+*§8.8 and Appendix E*
 
-This was perhaps the most instructive example of the entire exercise.
-
-Several agents observed that the effective Dirac operator employed in the glued-sheet construction leaves a relative algebraic direction undetected. They constructed pairs of states whose spectral distance is infinite, as well as pairs whose distance can become arbitrarily small.
-
-These observations appear devastating if one interprets the proposed minimum duration as a universal positive lower bound on the distance between arbitrary distinct states of the ambient algebra.
-
-There were, however, two important restrictions in the physical calculation.
-
-- The construction deliberately employs an effective two-dimensional differential geometry, retaining the directions relevant to the simplified transition being studied.
-- The numerical distance calculation considers the first transverse modes, with a normalized distinction between the endpoint states.
-
-**In particular, I was taking**
+Two states can be made arbitrarily hard to distinguish by mixing each with the same state. To read the clock I fix how well the endpoints can be distinguished. I test the first transverse modes at unit contrast,
 
 $$
-\max\{d_1,d_2\}=1,
-\qquad
-d_i=|\varphi(V_i)-\psi(V_i)|.
+d_i=|\varphi(V_i)-\psi(V_i)|,\qquad \max\{d_1,d_2\}=1.
 $$
 
-This last assumption had remained tacit in passing from the general expressions of Appendix E to the numerical bounds in §8.8.
+I had left this condition implicit. I also corrected the upper bound by a factor of $\sqrt{2}$ and withdrew its extension to the full algebra.
 
-The distinction is physically important. One can always make two states increasingly indistinguishable by mixing them with a common state. Such a procedure simultaneously removes the distinction that the proposed elementary clock is intended to measure.
+I start with the bare generators because interpreting higher powers as labels for different durations already presupposes a rule for those durations. Only the tests are restricted. The states may contain higher harmonics. At $\Theta=1/3$, allowing the third harmonic as a test raises the distance for the example in Appendix E to at least $1/2$.
 
-The agents also uncovered a genuine normalization error in the Fourier-mode estimate and an unjustified extension of a restricted upper bound to the full algebra. I corrected both in the revision used for the second reading. The original first-mode upper bound acquires an additional factor of $\sqrt{2}$.
+The classical bracket motivates the condition $\tau_\Theta=\Theta$. Appendix E constructs endpoints satisfying it for $1/3\leq\Theta\leq1/2$ and fixes their two contrasts up to interchange. The full states retain some freedom.
 
-**Are the states chosen by hand to obtain the identity?** The classical bracket gives us the relation we want to quantize. Once its proportionality constant is normalized to one, we require $\tau_\Theta=\Theta$. What I had to establish was that a quantum system satisfying this requirement exists.
-
-Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$, inclusive. On this principal branch, among all pairs at unit contrast, the equality fixes the two numbers $\{d_1,d_2\}=\{1,r_\Theta\}$ uniquely up to interchange. This leaves freedom in the full states. Appendix H shows how one such pair arises from localized jumps.
-
-**Does the minimum refer to one piece of the curve or to the whole transition?** In the calculation just described I measure the whole transition. To ask the same question of either piece, I have to use its own pair of generators. The distinction matters when comparing durations. Appendix E.4 now gives [an example with two equal sheets](#two-equal-sheets) in which we can make all three measurements. The two individual readings leave a free parameter in the states. Measuring the whole transition fixes it.
-
-**Why are there two nearby minima?** The identity gives $1/3$ exactly. If we allow the distance to differ from the parameter, the same first-mode measurement at unit contrast can reach $0.331392$. The [distinction between the classical boundary and the quantum interior](#quantum-interior) explains why I take the second value seriously as a conjecture.
-
-**Can the clock actually read the events of §3?** In the second round, three readers asked what happens if one uses the states immediately before and after the quantum jump as the endpoints in §8.8. With the lifts of Appendix E, the contrast for each projector $p_i$ of trace $s>0$ satisfies
-
-$$
-d_i=\frac{|\tau(p_iV_i)|}{s}\leq\frac{\sin(\pi s)}{\pi s}<1.
-$$
-
-One can see why by concentrating all the available weight in a single arc of the temporal circle. Even in this most favourable case, one is still averaging over a finite range of phases. The modulus of the average falls short of one.
-
-The objection is correct at every positive $s$. But the upper bound itself suggests a question. **What is physically getting smaller as $s\to0$?** If it were the duration of the elementary process, we would be defeating the very purpose of the construction. In Appendix H it is the fraction of each sheet occupied by the event. I explain the distinction in [example 7](#reading-projectors) below.
-
-**Why stop at the first modes?** Two readers showed that allowing all harmonics increases the distance beyond $\Theta$ for the same endpoints and effective seminorm on the interval considered. Appendix E gives a simple example. At $\Theta=1/3$, adding just the third harmonic allows the test
-
-$$
-a=\tfrac13\operatorname{Re}V_1+\tfrac16\operatorname{Re}(V_1^3).
-$$
-
-The cubic term commutes with the bridge. The test still satisfies the bound, yet the same endpoints now give $1/2$. The enlarged distance is therefore at least $1/2$, and these endpoints cease to satisfy the quantization condition.
-
-My reason for using the plain generators goes back to the classical construction in Remark 11.1. In the infinitesimal description, in normal coordinates, these are the variables we start with. All powers already exist in the quantum algebra. Interpreting them as labels for the different possible durations of a finite micro-process presupposes a rule for those values. The probabilistic dynamics supplies that rule independently. The restriction is on the tests used in the first measurement. The states themselves may contain higher harmonics.
+The minimum with the identity imposed is exactly $1/3$. Relaxing it gives $0.331392\ldots$. I explain [why I distinguish these values](#quantum-interior) and [how two durations of one third give a single jump of two thirds](#two-equal-sheets) below.
 
 </details>
 
 <details class="ai-details" id="reading-extinction">
-<summary><span>5.</span> Does the microscopic dynamics inevitably lead to extinction?</summary>
+<summary><span>5.</span> Would extinction of the branching process prevent matter from propagating?</summary>
 
-*Foundations, §5. Applications, §§5–7 and Appendices D–E*
+*§5. Applications, §§5–7 and Appendices D–E*
 
-Two agents obtained a particularly interesting mathematical result. Under a specific combination of the original geometry-only activation law, minimum sheet area and area-conserving fragmentation, the probability of indefinite survival of a branching process originating from a finite sheet vanishes.
+For a finite initial sheet, the geometry-only activation law, a minimum sheet area and area-conserving fragmentation can make indefinite survival of the branching process impossible.
 
-The immediate temptation is to conclude that the theory cannot produce an extended spacetime, or even sustain the causal propagation of matter.
+What must fragmentation accomplish physically? It must produce enough near-minimal sheets on a future spatial slice to give space a granular structure. Radiation can then propagate through connected sheets that retain their size. It does not require each sheet to keep splitting.
 
-**My clarification was that the physical objective of the fragmentation mechanism is to generate sufficiently many near-minimal sheets on a future spatial slice, producing a microscopic granulation of space.**
-
-Once such a granulation exists, the problem of causal propagation of matter is addressed through a different argument. An elementary sheet can retain its characteristic size as matter propagates through the connected microscopic geometry. There is no physical requirement that each such sheet continue to fragment in order for propagation to occur.
-
-Consider, for instance, the distinction between generating an enormous number of elementary constituents during an inflationary phase and subsequently transporting radiation through the resulting geometry. These are two quite different physical problems.
-
-This distinction is already developed explicitly in the Applications paper, particularly in its discussion of causal percolation and free radiation transport.
-
-The extinction result remains an interesting restriction on the particular branching model examined by the agents. The relevant quantitative questions for the proposed cosmological mechanism concern the amount of granulation that can actually be produced, its connectivity, and the subsequent persistence of the causal support required for transport.
+The quantitative questions are how many sheets form, how they connect and how long the necessary causal paths persist.
 
 </details>
 
 <details class="ai-details" id="reading-lorentz">
-<summary><span>6.</span> Does the discrete Lorentz group violate macroscopic Lorentz invariance?</summary>
+<summary><span>6.</span> How could discrete Lorentz transformations give smooth curvature?</summary>
 
-*Foundations, §7, §8.9.2 and Appendix D*
+*§7, §8.9.2 and Appendix D*
 
-Another agent exhibited an example in which an exact discrete Lorentz transformation of the integer labels fails to preserve the physical interval obtained after assigning the corresponding spectral lengths.
+An exact Lorentz transformation of integer labels can fail to preserve the physical interval once we assign lengths to those labels. Appendix D distinguishes this operation from transforming coarse physical coordinates and approximating the result by allowed spectral values.
 
-The calculation tests whether the nonlinear assignment of physical lengths to integer labels intertwines the discrete arithmetic Lorentz action with the usual Lorentz action on physical coordinates.
+A sharper obstruction concerns curvature. A product of integral Lorentz matrices is still integral. If such products approach the identity, they must eventually equal it. Shrinking those loops and dividing their logarithms by the loop areas would give zero curvature.
 
-**The paper explicitly distinguishes these two operations.**
-
-At the microscopic level, one studies exact transformations preserving the arithmetic structure. At the macroscopic level, the proposed effective prescription acts on coarse physical coordinates and subsequently approximates the transformed values by admissible spectral coordinates, whose separation decreases at large scales.
-
-Appendix D discusses precisely why these operations cannot generally be interchanged. It also investigates the absence of small rapidities in the integral subgroup and a possible enlargement through rational transformations at coarser resolutions.
-
-The counterexample provides a useful illustration of the difficulty that motivates this construction. The outstanding physical problem is to establish how the effective transformation and transport laws emerge from the microscopic theory.
-
-**Can we recover smooth curvature just by shrinking a loop?** A further objection in the readings goes to the heart of this question. A product of integral Lorentz matrices is still integral. If a sequence of such products approaches the identity, it must eventually equal the identity. Dividing the logarithm by the loop area would then give zero.
-
-A loop that is small for a macroscopic observer can still surround many micro-spacetimes. In §8.9.2 I first group them into blocks. I assume that comparing frames between neighbouring blocks gives an effective transport admitting a smooth limit. It is the small loops of that transport that should measure the curvature of the emergent spacetime. Deriving this collective transport remains an open problem.
+A macroscopically small loop can still surround many micro-spacetimes. I now make explicit the assumption that **transport between blocks of sheets** admits a smooth description. Deriving this collective transport from the microscopic dynamics remains open.
 
 </details>
 
 <details class="ai-details" id="reading-projectors">
-<summary><span>7.</span> What does the transition probability actually measure?</summary>
+<summary><span>7.</span> What does the transition probability measure?</summary>
 
-*Foundations, opening of §3, §§3.1.1 and 3.4*
+*§§3.1–3.4 and Appendix H*
 
-This is an example in which the agents identified a genuine mistake in my derivation. Several of them noticed that the problem was already visible at $t=0$.
+The error in my original derivation was visible at $t=0$. Projectors on different sheets can overlap. A test of the target projector can therefore be positive before any transition has occurred.
 
-I had treated the projectors associated with two different micro-spacetimes as mutually orthogonal in the calculation of their populations. The fact that they belong to different embedded tori does not imply this. In the four-generator example, if the two main projectors have the same trace $s$ and $p_i=\Pi_i$, preparing the system in the state $p_2/s$ gives a probability $s$ of obtaining a positive result upon testing $p_1$, even before any transition has occurred.
-
-How, then, could the probability of the transition from $2$ to $1$ start at zero, as required by the formula on which much of the subsequent development relies?
-
-**The physical question I had in mind was whether the system had actually undergone the quantum jump from one micro-spacetime to the other by time $t$.** I had inadvertently identified this with the probability of obtaining a positive result upon measuring the target projector at time $t$. The two questions coincide in the familiar two-state decay model I was using as a guide. Here they can have different answers.
-
-Section 3.4 already explains why this distinction matters physically in Tor.QG. I take the actual occurrence of quantum collapse to be the fundamental source of change. This suggests counting the first occurrence of the designated jump directly.
-
-**There was a second question. Does the operator implementing this jump actually exist?** In the opening of §3 I had used equality of the trace weights to conclude that a partial isometry $w$ carries the source projector into the target projector. This implication holds for projections in a single irrational noncommutative two-torus. Here, however, the two projectors belong to different sheets of a four-torus.
-
-Even for two identical sheets, the standard Powers–Rieffel projectors can have the same trace while their [Chern numbers distinguish the two coordinate planes](https://arxiv.org/pdf/1506.04492#page=18). No partial isometry in the original four-torus $C^*$-algebra connects that pair.
-
-The distinction between the two roles of the projectors, already emphasized at the beginning of §3, suggests a natural resolution. I retain the original sheet algebras for the spectral geometry. For quantum probability and the effective dynamics I use the von Neumann algebra obtained by taking the weak closure of the two sheets together in the representation defined by their canonical trace. In the four-generator model with irrational sheet parameters and only a timelike cross coupling, this algebra is a type $\mathrm{II}_1$ factor. Here equal trace **does** guarantee the existence of $w$. The choice of a particular channel remains part of the physical model.
-
-With the channel so obtained and the same purely dissipative Lindblad generator, the probability of no jump up to $t$ for an initially active state is $e^{-\gamma t}$. Consequently,
+The physical event I want to count is **the first occurrence of the designated jump**. For an initially active source, the probability of no jump by time $t$ is $e^{-\gamma t}$. Thus
 
 $$
 P_{2\to1}(t)=1-e^{-\gamma t}.
 $$
 
-Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. For unequal trace weights $a$ and $b$, the fraction of the uniformly prepared source $\Pi_2/b$ that can participate is $\min\{a,b\}/b$, as in the original formula. Neither result requires orthogonality of the two geometric projectors.
+I also had to justify the operator that implements the jump. In the irrational model of §3, equal trace suffices in the joint tracial von Neumann factor. It need not suffice in the original four-torus algebra. Appendix H.7 constructs the jump separately for the rational example.
 
-I revised both the opening of §3 and the derivation in §3.1.1 accordingly. What I find particularly interesting about this correction is that the physical interpretation of collapse, originally discussed after obtaining the formula, now enters directly into its derivation. One must specify which jump represents the physical transition. The equation for the averaged state alone leaves that choice open.
-
-**Can the very same transition give us both the probability and the duration?** This was the question that remained after the second round of readings. The difficulty in [example 4](#reading-distance) arises precisely because §3 now tells us what the states on either side of the jump are.
-
-Think of the initial and final spatial cross-sections of a classical worldsheet. Each can have zero two-dimensional area, even when a finite proper time separates them. This suggests keeping the two micro-spacetimes fixed and localizing the events that delimit the transition.
-
-In §§H.1–H.6, with irrational sheet parameters, I allow myself one further choice. I take the whole sheets as the parent events. Where §3 takes the largest available pair of equal-trace subprojections, here I select a smaller pair of trace $s=1/N$ each. On the final sheet I concentrate the event in a single narrow arc. On the initial sheet I place a fraction $r$ of its weight near one phase and distribute the remainder over many small, equally spaced arcs. Figure 25 shows how the total width can shrink while part of the normalized distribution remains uniform in the limit.
-
-At each finite $N$ I first normalize the initial state and calculate the jump. I then use the states on the two sides of **that same jump** to calculate the distance. As $N$ increases, they approach the two endpoints of Appendix E. For $1/3\leq\Theta\leq1/2$ and the choice $r=r_\Theta$ made there, the first-mode duration tends to $\Theta$, while the probability conditional on preparing the active event is $1-e^{-\gamma t}$ at every $N$.
-
-There is a useful check on this interpretation. If I prepare the whole source sheet uniformly instead, the probability of this particular jump is $(1-e^{-\gamma t})/N$ and tends to zero. The sheet areas and the elementary interval of proper time remain fixed throughout. Appendix H establishes that such preparations exist. Why the dynamics should select one remains open.
-
-**What changes when both sheets have parameter $1/3$?** The earlier argument used irrational sheet parameters. Here $V_1^3$ and $V_2^3$ commute with every generator of the four-torus. A jump within this algebra has to preserve the weight in each sector distinguished by these quantities. Two windows of equal total weight can occupy different sectors.
-
-In Appendix H.7 I keep the part of each window compatible with the other one. The exchange relation rotates a window by a third of a turn. By arranging the windows so that their three rotated copies are disjoint, I can write the jump operator down explicitly,
-
-$$
-w_N=\sqrt{3}\,p_1p_2.
-$$
-
-The windows $p_i$ occupy a fraction $1/N$ of their respective sheets. Each of the two active projections has weight $3/N^2$ in the joint algebra. When I normalize and restrict each state to its own sheet, the extra factor cancels. I recover the same endpoint measurements and, conditional on preparing the active source, the same probability $1-e^{-\gamma t}$. The distinction matters if I start with the whole source sheet uniformly prepared. In that case the probability of this particular jump is $(3/N^2)(1-e^{-\gamma t})$.
+To read the duration of that same jump, Appendix H localizes the initial and final events. What shrinks is the fraction of each sheet occupied by the event. The duration stays fixed. The formula above remains conditional on preparing the active source. For a uniformly prepared whole sheet, the probability of that particular jump tends to zero.
 
 </details>
 
 <details class="ai-details" id="reading-yang-mills">
 <summary><span>8.</span> Does the Yang–Mills calculation require a finite projective module?</summary>
 
-*Foundations, §§3.2–3.3 and 8.7, Appendices C.1.1 and E.3.7–8*
+*§§3.2–3.3 and 8.7, Appendices C.1.1 and E.3*
 
-One reader asked whether the constant curvature I wrote down could actually occur on a finite projective module over the joint noncommutative four-torus. This is a substantial objection. On such a module the allowed fluxes satisfy integrality conditions. Even if each sheet separately admits a constant-curvature connection, I cannot simply prescribe the mixed curvature of the pair.
+The fluxes on a finite projective module must satisfy integrality conditions. The existence of a connection on each sheet does not guarantee that their prescribed mixed curvature is possible on such a module.
 
-**What did I need the connection to measure?** Suppose I transport first along a direction of one micro-spacetime and then along a direction of the other. What changes if I interchange the order?
+Section 3.2 now constructs an auxiliary connection directly and corrects the sign in the right action. Transport around a unit rectangle gives the exchange phase of the two generators. The first change per unit area as the rectangle shrinks gives the curvature. For this step I use the real parameter supplied by the geometry, since the phase alone fixes it only modulo integers.
 
-In §3.2 I now construct the auxiliary connection explicitly. I also correct a sign in the right action, where composing two operators reverses the order of the algebra elements. For a rectangle of sides $u$ and $v$, the resulting parallel transport around the loop is
+Why should making a second copy of the auxiliary space double the energy of the same transition? The squared mixed curvature is a scalar times the identity. I use the common value measured in any normalized auxiliary state as the density. This leaves the cost independent of the number of copies.
 
-$$
-H_{\mu\nu}(u,v)=e^{2\pi iuvT_{\mu\nu}}1_E,
-\qquad T=\Theta_{\rm sub}.
-$$
-
-Take a unit rectangle and we recover the exchange phase of the Weyl generators. Shrink the same rectangle and the first change per unit area gives the curvature $2\pi iT_{\mu\nu}1_E$. Here I use the real values of $T$ supplied by the geometry. The exchange phase alone only fixes them modulo integers.
-
-**Which quantity should enter the action?** Imagine making a second copy of the auxiliary space. The two micro-spacetimes and the possible transition between them are still exactly the same. Why should the energetic cost double?
-
-The squared mixed curvature is a scalar times the identity. Every normalized auxiliary state therefore gives the same value,
-
-$$
-q_{\rm mix}=(2\pi)^2\|\Theta_{IJ}\|_{\rm HS}^2 .
-$$
-
-I use this common value as the density. The norm here simply sums the squared magnitudes of the four entries of the mixed block and takes the square root. The joint spectral geometry supplies the volume weight proportional to $A_1 A_2$. Taking the square root of the resulting expression gives, with the normalization of §3.2 and a single timelike cross component,
-
-$$
-A_{\rm edge}(1,2)=\sqrt{A_1 A_2}\,\Theta_{12}.
-$$
-
-This explains precisely where the physical prescription enters. Taking the common scalar value makes the answer independent of how many copies I use. It also removes the need to take a trace over the entire auxiliary space or assume the existence of a finite projective module with that curvature.
-
-There is an important distinction here. The four-dimensional volume just used belongs to the **joint phase space**. On the glued spacetime sheet of §8.7, the base integral runs **only along the common spatial seam**. In Planck units the squared curvature already supplies $\Theta^2$, giving $2\ell_s\Theta^2$ after the spatial integral and the trace over the two sheets. Integrating once more over a time interval of length $\Theta$ would count the duration twice.
+The joint phase space supplies a four-dimensional volume weight. On the glued spacetime sheet the base integral runs **only along the spatial seam**. The squared curvature already supplies both powers of the duration.
 
 </details>
 
-### Which version did the agents read? {#foundations-readings}
+### A suggested prompt for an AI-assisted reading
 
-I repeated the experiment with six fresh agents, giving each one the same question as its counterpart in the first round. One question asked for an explanation and five asked for an assessment. The agents received the paper without our previous discussion or the earlier answers. They could see some profile and project information, so the exercise was only partially blinded.
-
-All five initial assessments raised the objection concerning the probability at $t=0$. All five in the second round accepted the revised first-jump calculation under its stated assumptions. Three then asked whether the same states could serve as the endpoints of the clock. It was in trying to answer this question that I developed Appendix H. Other objections persisted, particularly those concerning the area normalization and the smooth curvature limit.
-
-For the third round I gave the same six questions to six fresh agents, one question each, using the 18:53 manuscript. The same limitation on blinding applies. All five assessments accepted the first-jump calculation for the stated preparation. Two singled out the construction in Appendix H.7 as a strength. All five still questioned the physical basis of the additional normalization in §3.5. The objection about the curvature behind the rate led to [example 8](#reading-yang-mills) and the subsequent revision of §3.2.
-
-- [First reading · 27 October 2026 manuscript (PDF)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing) — the 151-page manuscript discussed in the original examples.
-- [Second reading · 30 December 2026, 10:42 AEST (PDF)](https://drive.google.com/file/d/15cHaAaQnj_SeJMt-X4R1qamEDyuxrwGY/view?usp=drivesdk) — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
-- [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). None of the three rounds used this version.
-- [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) — the 155-page revision between the second and third rounds. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
-- [Third reading · Two equal sheets and one jump · 30 December 2026, 18:53 AEST (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) — 159 pages. Section 8.8 presents the three readings. Appendix E.4 (pp. 142–143) calculates them, and Appendix H.7 (pp. 152–153) constructs the jump.
-- [Mixed curvature and the transition energy · 30 December 2026, 21:27 AEST (PDF)](https://drive.google.com/file/d/15iOlw_1pzcHJE5UEzdjpcxo69pi5eMZ0/view?usp=drivesdk) — 162 pages. This revision follows the third reading. Sections 3.2–3.3 (pp. 17–21) derive the parallel transport and explain the scalar density. Section 8.7 (p. 66) identifies the spatial integral. Appendices C.1.1 and E detail the two descriptions of the curvature.
-- [The classical boundary and the quantum interior · 30 December 2026, 21:57 AEST (PDF)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) — 163 pages. Section 2 corrects the area formula. Sections 7 and 8.9.2 distinguish discrete loops from the collective curvature limit. Sections 6.10 and 8.8 and Appendix E.4 distinguish the exact minimum of the identity model from the conjecture used in the Immirzi estimate.
-
-### What would constitute a serious objection?
-
-The preceding examples should give some indication of the level at which I believe the proposal ought to be critically examined.
-
-A particularly serious objection would be one demonstrating that the simplified physical assumptions are mutually incompatible, that a proposed mechanism fails even within its intended regime, that a discarded degree of freedom is indispensable for the phenomenon under investigation, or that the resulting framework makes physical predictions incompatible with observation.
-
-These are precisely the kinds of difficulties I am interested in identifying.
-
-There is also considerable value in identifying mathematical errors in the particular realizations employed throughout the paper. Their physical significance must be assessed individually. A missing normalization factor, an unnecessarily general theorem, an unjustified physical prescription and a contradiction between fundamental physical assumptions have very different consequences for a research programme.
-
-### A suggested instruction for AI-assisted readings
-
-Readers wishing to employ an AI agent to assess the theory may find the following instruction useful.
-
-> Before critically assessing a result, reconstruct the intended physical argument and identify the assumptions, simplifications and particular choices under which it is being developed. Consider both explicit assumptions and plausible implicit ones supported by the surrounding discussion.
->
-> When presenting a counterexample, establish whether it belongs to the intended physical regime. If a mathematical statement fails as written, investigate whether a minimal correction or restriction recovers the intended physical result.
->
-> Distinguish clearly between an error in a particular mathematical realization, an insufficiently justified physical assumption, an open generalization and an inconsistency affecting the fundamental physical picture.
->
-> Give the strongest objections that survive this examination. Apply the same critical standard to any proposed resolution.
+> Reconstruct the physical question and the assumptions used in the calculation. Distinguish explicit restrictions from assumptions you have inferred. For each serious objection, show where the argument fails and whether the counterexample lies within the intended regime. If a correction is possible, check it against the rest of the theory. Which conclusions change, and which questions remain open?
 
 ## 1. The classical problem comes first
 
@@ -785,7 +581,7 @@ Hence the global phase-space noncommutation structure is controlled internally b
 
 This is the intended quantum counterpart of the metric dependence of the classical gravitational Poisson structure.
 
-There is a simple way to see how this same parameter enters the energy of a transition. [Transport around a rectangle](#reading-yang-mills) with one side in each sheet. The unit rectangle gives the exchange phase. The infinitesimal rectangle measures the mixed curvature. This is the connection between the algebra above and the Yang–Mills calculation in §3.2 of Foundations.
+There is a simple way to see how this same parameter enters the energy of a transition. <a href="#reading-yang-mills" onclick="document.getElementById('reading-yang-mills').open = true">Transport around a rectangle</a> with one side in each sheet. The unit rectangle gives the exchange phase. The infinitesimal rectangle measures the mixed curvature. This is the connection between the algebra above and the Yang–Mills calculation in §3.2 of Foundations.
 
 ## 7. At this point, why call any of this physical time?
 
@@ -1541,7 +1337,7 @@ $$
 \frac14 S_G=(\ell\times t)\times t.
 $$
 
-In the Gaussian, non-accelerated description, this expression comes from the $1+1$-dimensional nc Euclidean Yang–Mills action. With the normalization used here, the [base integral](#reading-yang-mills) runs over the spatial length $\ell$. The squared curvature already supplies both powers of $t$. One belongs to the energy density and the other multiplies the energy in the action.
+In the Gaussian, non-accelerated description, this expression comes from the $1+1$-dimensional nc Euclidean Yang–Mills action. With the normalization used here, the <a href="#reading-yang-mills" onclick="document.getElementById('reading-yang-mills').open = true">base integral</a> runs over the spatial length $\ell$. The squared curvature already supplies both powers of $t$. One belongs to the energy density and the other multiplies the energy in the action.
 
 Thus the quantity conjugate to the Gaussian time $t$ is
 
@@ -1861,7 +1657,7 @@ What if we quantize waves of the continuum field itself? For a compressible flui
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
-- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
+- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) · [Original manuscript and review discussion](#foundations-readings)
 - [Tor.QG II — Applications (preprint)](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing) — under review at *Classical and Quantum Gravity*, currently in the revision round.
 - [Mathematical-physics publications](../publications.qmd#mathematical-physics)
 
