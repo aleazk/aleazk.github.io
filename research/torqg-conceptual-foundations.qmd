@@ -77,7 +77,7 @@ However, a recurring difficulty also became apparent. An agent would examine a r
 
 In several instances, a very short clarification of the physical setup substantially changed the assessment. Sometimes the relevant restriction was already present in the paper. Sometimes it was implicit in the construction. In other cases, the discussion revealed that I had indeed failed to express it adequately.
 
-I have kept the original discussion and added follow-ups in examples 1, 4 and 7. [Example 8](#reading-yang-mills) arose in the third round. The [reading history](#foundations-readings) identifies the manuscript used in each round.
+I have kept the original discussion and added follow-ups in examples 1, 4, 6 and 7. [Example 8](#reading-yang-mills) arose in the third round. The [reading history](#foundations-readings) identifies the manuscript used in each round.
 
 The following are some particularly instructive examples.
 
@@ -202,6 +202,8 @@ Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$,
 
 **Does the minimum refer to one piece of the curve or to the whole transition?** In the calculation just described I measure the whole transition. To ask the same question of either piece, I have to use its own pair of generators. The distinction matters when comparing durations. Appendix E.4 now gives [an example with two equal sheets](#two-equal-sheets) in which we can make all three measurements. The two individual readings leave a free parameter in the states. Measuring the whole transition fixes it.
 
+**Why are there two nearby minima?** The identity gives $1/3$ exactly. If we allow the distance to differ from the parameter, the same first-mode measurement at unit contrast can reach $0.331392$. The [distinction between the classical boundary and the quantum interior](#quantum-interior) explains why I take the second value seriously as a conjecture.
+
 **Can the clock actually read the events of §3?** In the second round, three readers asked what happens if one uses the states immediately before and after the quantum jump as the endpoints in §8.8. With the lifts of Appendix E, the contrast for each projector $p_i$ of trace $s>0$ satisfies
 
 $$
@@ -248,7 +250,7 @@ The extinction result remains an interesting restriction on the particular branc
 <details class="ai-details" id="reading-lorentz">
 <summary><span>6.</span> Does the discrete Lorentz group violate macroscopic Lorentz invariance?</summary>
 
-*Foundations, §7 and Appendix D*
+*Foundations, §7, §8.9.2 and Appendix D*
 
 Another agent exhibited an example in which an exact discrete Lorentz transformation of the integer labels fails to preserve the physical interval obtained after assigning the corresponding spectral lengths.
 
@@ -261,6 +263,10 @@ At the microscopic level, one studies exact transformations preserving the arith
 Appendix D discusses precisely why these operations cannot generally be interchanged. It also investigates the absence of small rapidities in the integral subgroup and a possible enlargement through rational transformations at coarser resolutions.
 
 The counterexample provides a useful illustration of the difficulty that motivates this construction. The outstanding physical problem is to establish how the effective transformation and transport laws emerge from the microscopic theory.
+
+**Can we recover smooth curvature just by shrinking a loop?** A further objection in the readings goes to the heart of this question. A product of integral Lorentz matrices is still integral. If a sequence of such products approaches the identity, it must eventually equal the identity. Dividing the logarithm by the loop area would then give zero.
+
+A loop that is small for a macroscopic observer can still surround many micro-spacetimes. In §8.9.2 I first group them into blocks. I assume that comparing frames between neighbouring blocks gives an effective transport admitting a smooth limit. It is the small loops of that transport that should measure the curvature of the emergent spacetime. Deriving this collective transport remains an open problem.
 
 </details>
 
@@ -369,6 +375,7 @@ For the third round I gave the same six questions to six fresh agents, one quest
 - [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) — the 155-page revision between the second and third rounds. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
 - [Third reading · Two equal sheets and one jump · 30 December 2026, 18:53 AEST (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) — 159 pages. Section 8.8 presents the three readings. Appendix E.4 (pp. 142–143) calculates them, and Appendix H.7 (pp. 152–153) constructs the jump.
 - [Mixed curvature and the transition energy · 30 December 2026, 21:27 AEST (PDF)](https://drive.google.com/file/d/15iOlw_1pzcHJE5UEzdjpcxo69pi5eMZ0/view?usp=drivesdk) — 162 pages. This revision follows the third reading. Sections 3.2–3.3 (pp. 17–21) derive the parallel transport and explain the scalar density. Section 8.7 (p. 66) identifies the spatial integral. Appendices C.1.1 and E detail the two descriptions of the curvature.
+- [The classical boundary and the quantum interior · 30 December 2026, 21:57 AEST (PDF)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) — 163 pages. Section 2 corrects the area formula. Sections 7 and 8.9.2 distinguish discrete loops from the collective curvature limit. Sections 6.10 and 8.8 and Appendix E.4 distinguish the exact minimum of the identity model from the conjecture used in the Immirzi estimate.
 
 ### What would constitute a serious objection?
 
@@ -614,11 +621,11 @@ $$
 
 One direction is interpreted as temporal and the other as spatial.
 
-The Dirac operator $D_{h_x}$, including its Weyl or conformal dressing, carries the metric information of that micro-spacetime. Using the spectral geometry one defines its sheet area, and Tor.QG imposes the identification
+The Dirac operator $D_{h_x}$ carries the metric information of that micro-spacetime. The conformal weight $h_x$ is constant within each sheet and may differ from one sheet to another. Thus $D_{h_x}=e^{-h_x}D$. Taking the inverse square in the area formula gives $\operatorname{Area}(x)=e^{2h_x}$ in units of the reference area. Tor.QG imposes the identification
 
 $$
 \boxed{
-\theta(x)=\sqrt{\operatorname{Area}(x)}.
+\theta(x)=\sqrt{\operatorname{Area}(x)}=e^{h_x}.
 }
 $$
 
@@ -876,6 +883,18 @@ $$
 $$
 
 On this branch the smallest first-mode distance at unit contrast is approximately $0.331392$. Requiring the distance to reproduce the parameter of its own algebra gives a minimum of exactly $1/3$. For each admissible $\Theta$ the two contrasts are fixed up to interchange. The <a href="#reading-distance" onclick="document.getElementById('reading-distance').open = true">discussion of the endpoint states</a> explains what freedom remains.
+
+### How far does the classical argument take us? {#quantum-interior}
+
+Imagine bringing the endpoints of a timelike curve closer and closer together. The classical bracket tells us how its leading term depends on the duration as we approach coincidence. At coincidence the entire region whose quantum structure we want to understand has shrunk to a point in the classical description.
+
+In this sense, we have approached the boundary of a micro-spacetime from the outside. We have good reason to require agreement with the linear relation there. How much can we infer about the interior?
+
+I started with the simplest possibility. I normalized the coefficient to one and extended the identity throughout the regime I was modelling. The distinction between an approximation and its solution matters here. Much as one can solve a free field model exactly and use it as a first approximation to an interacting system, here one can solve the distance problem exactly within the chosen model. Its minimum is $1/3$.
+
+Now keep the same first modes, bridges and unit contrast, and relax just the identity. The minimum moves slightly, to $0.331392$ at parameter $0.371010$. Appendix E.4 shows that the same minimum occurs when we measure **one constituent**. It is this reading that enters the [comparison with the dynamical estimate](#minimum-duration-entropy).
+
+My conjecture is that a more complete theory will match an outer regime, where the classical relation remains a good approximation, to an interior where the distance can depart from it. The lower value may be a better estimate of the minimum there. We still need a physical law for the interior to decide this. The distinction concerns what the two descriptions can resolve. An elementary jump still happens as a whole.
 
 ### Can one jump have two constituent durations? {#two-equal-sheets}
 
@@ -1633,9 +1652,9 @@ No sum over all possible spin values is being performed at this stage. The later
 
 This is precisely the *quantum* energy form used in the Frodden–Ghosh–Perez local horizon framework. In Tor.QG it is the horizon specialization of the microscopic fact that sheet area is already a *quantum* energy-like quantum of time and space. This gives the horizon energy a microscopic origin without requiring the classical expression to hold first.
 
-### The minimum duration and the entropy count
+### The minimum duration and the entropy count {#minimum-duration-entropy}
 
-There are two independent Tor.QG estimates for the minimum quantum duration. The transition-glued construction gives the kinematical value $V_{\mathrm{kin}}\simeq0.331$, while the effective dissipative dynamics and Markov normalization give the dynamical value $V_{\mathrm{dyn}}\simeq0.300$. Since the first estimate is mainly kinematical and the second mainly dynamical, and since they push the value slightly in opposite directions, we take the symmetric averaged estimate
+For this comparison both estimates refer to **one micro-spacetime**. I take $V_{\mathrm{kin}}\simeq0.331$ as the conjectured kinematical estimate for the [quantum interior](#quantum-interior). The dissipative dynamics, probability normalization and equal-duration energy matching give $V_{\mathrm{dyn}}=1/(4\sqrt{\ln 2})\simeq0.300$. Following the Applications paper, I give the two estimates equal weight. Using the rounded values shown here gives
 
 $$
 \bar V_{\min}
@@ -1653,7 +1672,7 @@ $$
 \simeq0.274.
 $$
 
-This is remarkably close to the standard black-hole entropy value of the Immirzi parameter. In this reading, the value is the logarithmic image of the minimum Tor.QG quantum duration after combining its kinematical and dynamical determinations.
+This comes close to the Immirzi parameter obtained in the black-hole entropy count used here. The average is a phenomenological estimate. Since $0.3155$ lies below the first-mode lower bound, it cannot itself be the reading of the spectral clock just constructed.
 
 In the standard LQG derivations of the black-hole entropy formula, there is an additional input besides the quantized area spectrum, the so-called “magnetic constraint” on the allowed spectrum values that should be considered in the counting problem. In Tor.QG the microscopic degrees of freedom relevant for the black-hole state counting belong to the finite Lie-bridge sector. The microscopic horizon section is closed and carries no uncompensated internal $SU(2)$ source. Gauge invariance requires its oriented Lie-bridge fluxes to carry no net internal charge.
 
@@ -1706,7 +1725,7 @@ $$
 u^{acc.}=(a\,\kappa\,\ln V)+(a\,\sigma_E^{acc.}\,\ln V).
 $$
 
-As in the calculation of the puncture energy, we particularize $V$ to the shortest possible time, and write its logarithmic term in the energy above as $\gamma_{\mathrm{eff}}$, which agrees with the LQG Immirzi parameter value to the precision displayed ($0.274$). Thus
+As in the calculation of the puncture energy, we use the estimate for the shortest Gaussian duration and denote its origin-regularized logarithmic image by $\gamma_{\mathrm{eff}}$. Thus
 
 $$
 u^{acc.}
@@ -1842,7 +1861,7 @@ What if we quantize waves of the continuum field itself? For a compressible flui
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
-- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/15iOlw_1pzcHJE5UEzdjpcxo69pi5eMZ0/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
+- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
 - [Tor.QG II — Applications (preprint)](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing) — under review at *Classical and Quantum Gravity*, currently in the revision round.
 - [Mathematical-physics publications](../publications.qmd#mathematical-physics)
 
