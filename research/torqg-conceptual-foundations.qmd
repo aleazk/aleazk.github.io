@@ -77,7 +77,7 @@ However, a recurring difficulty also became apparent. An agent would examine a r
 
 In several instances, a very short clarification of the physical setup substantially changed the assessment. Sometimes the relevant restriction was already present in the paper. Sometimes it was implicit in the construction. In other cases, the discussion revealed that I had indeed failed to express it adequately.
 
-I have kept the original discussion and added follow-ups in examples 1, 4 and 7. The [account of the second round](#foundations-readings) follows the examples.
+I have kept the original discussion and added follow-ups in examples 1, 4 and 7. [Example 8](#reading-yang-mills) arose in the third round. The [reading history](#foundations-readings) identifies the manuscript used in each round.
 
 The following are some particularly instructive examples.
 
@@ -317,17 +317,58 @@ The windows $p_i$ occupy a fraction $1/N$ of their respective sheets. Each of th
 
 </details>
 
+<details class="ai-details" id="reading-yang-mills">
+<summary><span>8.</span> Does the Yang–Mills calculation require a finite projective module?</summary>
+
+*Foundations, §§3.2–3.3 and 8.7, Appendices C.1.1 and E.3.7–8*
+
+One reader asked whether the constant curvature I wrote down could actually occur on a finite projective module over the joint noncommutative four-torus. This is a substantial objection. On such a module the allowed fluxes satisfy integrality conditions. Even if each sheet separately admits a constant-curvature connection, I cannot simply prescribe the mixed curvature of the pair.
+
+**What did I need the connection to measure?** Suppose I transport first along a direction of one micro-spacetime and then along a direction of the other. What changes if I interchange the order?
+
+In §3.2 I now construct the auxiliary connection explicitly. I also correct a sign in the right action, where composing two operators reverses the order of the algebra elements. For a rectangle of sides $u$ and $v$, the resulting parallel transport around the loop is
+
+$$
+H_{\mu\nu}(u,v)=e^{2\pi iuvT_{\mu\nu}}1_E,
+\qquad T=\Theta_{\rm sub}.
+$$
+
+Take a unit rectangle and we recover the exchange phase of the Weyl generators. Shrink the same rectangle and the first change per unit area gives the curvature $2\pi iT_{\mu\nu}1_E$. Here I use the real values of $T$ supplied by the geometry. The exchange phase alone only fixes them modulo integers.
+
+**Which quantity should enter the action?** Imagine making a second copy of the auxiliary space. The two micro-spacetimes and the possible transition between them are still exactly the same. Why should the energetic cost double?
+
+The squared mixed curvature is a scalar times the identity. Every normalized auxiliary state therefore gives the same value,
+
+$$
+q_{\rm mix}=(2\pi)^2\|\Theta_{IJ}\|_{\rm HS}^2 .
+$$
+
+I use this common value as the density. The norm here simply sums the squared magnitudes of the four entries of the mixed block and takes the square root. The joint spectral geometry supplies the volume weight proportional to $A_1 A_2$. Taking the square root of the resulting expression gives, with the normalization of §3.2 and a single timelike cross component,
+
+$$
+A_{\rm edge}(1,2)=\sqrt{A_1 A_2}\,\Theta_{12}.
+$$
+
+This explains precisely where the physical prescription enters. Taking the common scalar value makes the answer independent of how many copies I use. It also removes the need to take a trace over the entire auxiliary space or assume the existence of a finite projective module with that curvature.
+
+There is an important distinction here. The four-dimensional volume just used belongs to the **joint phase space**. On the glued spacetime sheet of §8.7, the base integral runs **only along the common spatial seam**. In Planck units the squared curvature already supplies $\Theta^2$, giving $2\ell_s\Theta^2$ after the spatial integral and the trace over the two sheets. Integrating once more over a time interval of length $\Theta$ would count the duration twice.
+
+</details>
+
 ### Which version did the agents read? {#foundations-readings}
 
 I repeated the experiment with six fresh agents, giving each one the same question as its counterpart in the first round. One question asked for an explanation and five asked for an assessment. The agents received the paper without our previous discussion or the earlier answers. They could see some profile and project information, so the exercise was only partially blinded.
 
 All five initial assessments raised the objection concerning the probability at $t=0$. All five in the second round accepted the revised first-jump calculation under its stated assumptions. Three then asked whether the same states could serve as the endpoints of the clock. It was in trying to answer this question that I developed Appendix H. Other objections persisted, particularly those concerning the area normalization and the smooth curvature limit.
 
+For the third round I gave the same six questions to six fresh agents, one question each, using the 18:53 manuscript. The same limitation on blinding applies. All five assessments accepted the first-jump calculation for the stated preparation. Two singled out the construction in Appendix H.7 as a strength. All five still questioned the physical basis of the additional normalization in §3.5. The objection about the curvature behind the rate led to [example 8](#reading-yang-mills) and the subsequent revision of §3.2.
+
 - [First reading · 27 October 2026 manuscript (PDF)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=sharing) — the 151-page manuscript discussed in the original examples.
 - [Second reading · 30 December 2026, 10:42 AEST (PDF)](https://drive.google.com/file/d/15cHaAaQnj_SeJMt-X4R1qamEDyuxrwGY/view?usp=drivesdk) — the 151-page revision with the first-jump derivation and the corrected first-mode bounds.
-- [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). Neither group read this version.
-- [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) — the 155-page revision following both readings. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
-- [Two equal sheets and one jump · 30 December 2026, 18:53 AEST (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) — 159 pages. Section 8.8 presents the three readings. Appendix E.4 (pp. 142–143) calculates them, and Appendix H.7 (pp. 152–153) constructs the jump. This revision followed both experiments.
+- [After the discussion · 30 December 2026, 13:34 AEST (PDF)](https://drive.google.com/file/d/1zea9z8z6xOyUkxNaoKMx10QhgUSCGeYk/view?usp=drivesdk) — the 155-page manuscript with the clarification in §11 (p. 89) and the new Appendix H (pp. 146–149). None of the three rounds used this version.
+- [Quantization condition · 30 December 2026, 16:23 AEST (PDF)](https://drive.google.com/file/d/1-s4Ymr4jVfL6T7n8spT7BxX43WvpShbw/view?usp=drivesdk) — the 155-page revision between the second and third rounds. It explains the choice of the first modes, proves uniqueness of the contrasts and gives a higher-harmonic example in Appendix E.
+- [Third reading · Two equal sheets and one jump · 30 December 2026, 18:53 AEST (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) — 159 pages. Section 8.8 presents the three readings. Appendix E.4 (pp. 142–143) calculates them, and Appendix H.7 (pp. 152–153) constructs the jump.
+- [Mixed curvature and the transition energy · 30 December 2026, 21:27 AEST (PDF)](https://drive.google.com/file/d/15iOlw_1pzcHJE5UEzdjpcxo69pi5eMZ0/view?usp=drivesdk) — 162 pages. This revision follows the third reading. Sections 3.2–3.3 (pp. 17–21) derive the parallel transport and explain the scalar density. Section 8.7 (p. 66) identifies the spatial integral. Appendices C.1.1 and E detail the two descriptions of the curvature.
 
 ### What would constitute a serious objection?
 
@@ -736,6 +777,8 @@ $$
 Hence the global phase-space noncommutation structure is controlled internally by the geometric data of its micro-spacetime sectors.
 
 This is the intended quantum counterpart of the metric dependence of the classical gravitational Poisson structure.
+
+There is a simple way to see how this same parameter enters the energy of a transition. [Transport around a rectangle](#reading-yang-mills) with one side in each sheet. The unit rectangle gives the exchange phase. The infinitesimal rectangle measures the mixed curvature. This is the connection between the algebra above and the Yang–Mills calculation in §3.2 of Foundations.
 
 ## 7. At this point, why call any of this physical time?
 
@@ -1479,12 +1522,12 @@ $$
 \frac14 S_G=(\ell\times t)\times t.
 $$
 
-(In the Gaussian, non-accelerated description, this is obtained from a $1+1$-dimensional nc Euclidean Yang–Mills action in our scheme; while both of these values, $\ell$ and $t$, are ultimately given by real numbers, their origin and behavior is completely different than that of the classical analogous quantities, so extra care must be taken before appliying to them any intuition from the classical framework.)
+In the Gaussian, non-accelerated description, this expression comes from the $1+1$-dimensional nc Euclidean Yang–Mills action. With the normalization used here, the [base integral](#reading-yang-mills) runs over the spatial length $\ell$. The squared curvature already supplies both powers of $t$. One belongs to the energy density and the other multiplies the energy in the action.
 
 Thus the quantity conjugate to the Gaussian time $t$ is
 
 $$
-E_G=\ell\,t.
+E_G=\int_{\rm space}t\,d\ell=\ell\,t.
 $$
 
 This is the microscopic Tor.QG statement that the $1+1$-dimensional sheet area $A_G=\ell\,t$ is already an energy-like quantity.
@@ -1638,7 +1681,7 @@ $$
 S=S_{geo}+S_{matt.}=(a\,t)\,t+(a\,\sigma_E\,t)\,t,
 $$
 
-where $a$ is the spatial area as considered in our theory (given by a sum of quantized values $a_j=\sqrt{j(j+1)}$, i.e., without the $8\pi\gamma$ factor used in LQG) and $\sigma_E$ the surface area energy density of matter. In the dynamical law, the common single $t$ integration in the action is canceled by the $t$ in the full transition probability formula
+where $a$ is the spatial area as considered in our theory (given by a sum of quantized values $a_j=\sqrt{j(j+1)}$, i.e., without the $8\pi\gamma$ factor used in LQG) and $\sigma_E$ the surface area energy density of matter. In the dynamical law, the common factor of $t$ multiplying the two energies in the action cancels against the $t$ in the numerator of the full transition probability formula
 
 $$
 P_j=1-\exp\left(-\frac{t}{u(j)\,t}\right),
@@ -1799,7 +1842,7 @@ What if we quantize waves of the continuum field itself? For a compressible flui
 ## Further reading
 
 - [Tor.QG I — Foundations](https://doi.org/10.1088/1361-6382/ae85a6)
-- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/1PMcnyOwJckDThLZONGbAmpGCDBJtE3db/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
+- [Revised and expanded Foundations manuscript (PDF)](https://drive.google.com/file/d/15iOlw_1pzcHJE5UEzdjpcxo69pi5eMZ0/view?usp=drivesdk) · [Earlier versions and reading history](#foundations-readings)
 - [Tor.QG II — Applications (preprint)](https://drive.google.com/file/d/1Q0bFm4rnP-s8szUEeWznGKtFtXbXgTyX/view?usp=sharing) — under review at *Classical and Quantum Gravity*, currently in the revision round.
 - [Mathematical-physics publications](../publications.qmd#mathematical-physics)
 
