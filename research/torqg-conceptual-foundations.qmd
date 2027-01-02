@@ -45,9 +45,10 @@ $$
 
 This is the point that most easily gets lost when Tor.QG is interpreted using definitions imported from other approaches to quantum gravity.
 
-## A methodological note on reading Toroidal Quantum Gravity {#reading-torqg}
+<details class="ai-details" id="reading-torqg">
+<summary>A methodological note on reading Toroidal Quantum Gravity</summary>
 
-### Why simplify so drastically?
+<h3 id="why-simplify-so-drastically">Why simplify so drastically?</h3>
 
 Part of my motivation for developing Tor.QG came from my own experience studying other approaches to quantum gravity, particularly Loop Quantum Gravity, and encountering the extraordinary conceptual and mathematical difficulties associated with the implementation of the dynamics, for instance through the Hamiltonian or Master Constraint programmes.
 
@@ -59,7 +60,7 @@ There may also be a physical reason why some of these simplifications are necess
 
 There is, of course, a genuine risk of discarding too much. Exploring where this happens is itself an important part of the research programme. My expectation is that more general treatments will introduce corrections to several of the results presented here, while potentially retaining much of the underlying physical picture.
 
-### A warning concerning AI-assisted readings {#foundations-readings}
+<h3 id="foundations-readings">A warning concerning AI-assisted readings</h3>
 
 Given the length and multidisciplinary character of the *Foundations* paper, I expect many prospective readers to first submit it to an AI agent for an explanation or critical assessment.
 
@@ -79,7 +80,7 @@ For transparency, I am sharing the original manuscript, the resulting revision a
 
 [Original PDF (27 Oct 2026)](https://drive.google.com/file/d/1esRG9MHAkNn53YTZ54-fLg9MIm9XmMbE/view?usp=drivesdk) · [Revised PDF (30 Dec 2026, 21:57 AEST)](https://drive.google.com/file/d/1WrKp4_L-qxAMpabACGCIovY9262DWvR8/view?usp=drivesdk) · [Review discussion](https://chatgpt.com/share/6b34fc47-1e94-83ec-849d-59de8fa245a9?ogimg=plain)
 
-### Eight examples from the review
+<h3 id="eight-examples-from-the-review">Eight examples from the review</h3>
 
 The references below are to the revised manuscript unless otherwise indicated.
 
@@ -183,7 +184,7 @@ I had left this last assumption tacit in passing from Appendix E to the numerica
 
 **Are the states chosen by hand to obtain the identity?** I do select the endpoints by requiring an equality. Where does that requirement come from? The classical Poisson bracket is proportional, to leading order, to the duration of the curve. This is the relation I want to quantize. Once its proportionality constant is normalized to one, we require $\tau_\Theta=\Theta$. What I had to establish was that a quantum system satisfying this requirement exists.
 
-Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$, inclusive. On this principal branch, among all pairs at unit contrast, the equality fixes the two numbers $\{d_1,d_2\}=\{1,r_\Theta\}$ uniquely up to interchange. This leaves freedom in the full states. I return to the physical preparation of these states in <a href="#reading-projectors" onclick="document.getElementById('reading-projectors').open = true">example 7</a>.
+Appendix E constructs such endpoints for every $\Theta$ between $1/3$ and $1/2$, inclusive. On this principal branch, among all pairs at unit contrast, the equality fixes the two numbers $\{d_1,d_2\}=\{1,r_\Theta\}$ uniquely up to interchange. This leaves freedom in the full states. I return to the physical preparation of these states in [example 7](#reading-projectors).
 
 **Why stop at the first modes?** My reason for using the plain generators goes back to the classical argument in Remark 11.1. In the infinitesimal description, in normal coordinates, these are the variables we start with. All powers already exist in the quantum algebra. Interpreting them as labels for the different possible durations of a finite process presupposes a rule for those values. The probabilistic dynamics supplies that rule independently. The restriction concerns the tests used in the first measurement. The states themselves may contain higher harmonics.
 
@@ -262,7 +263,7 @@ I retain the original sheet algebras for the spectral geometry. For quantum prob
 
 Upon the jump, the initial state $p_2/s$ is carried precisely into $p_1/s$. For a target of trace $a$ and a source of trace $b$, the largest fraction of the uniformly prepared source $p_2/b$ that can participate is $\min\{a,b\}/b$, as in the original formula. Neither result requires orthogonality of the two geometric projectors.
 
-**Can the very same transition give us both the probability and the duration?** Once we know the states immediately before and after the jump, we can try using them as the endpoints of the clock in <a href="#reading-distance" onclick="document.getElementById('reading-distance').open = true">example 4</a>. There is a difficulty. With the lifts of Appendix E, a projector $p_i$ of trace $s>0$ gives
+**Can the very same transition give us both the probability and the duration?** Once we know the states immediately before and after the jump, we can try using them as the endpoints of the clock in [example 4](#reading-distance). There is a difficulty. With the lifts of Appendix E, a projector $p_i$ of trace $s>0$ gives
 
 $$
 d_i=\frac{|\tau(p_iV_i)|}{s}\leq\frac{\sin(\pi s)}{\pi s}<1.
@@ -320,7 +321,7 @@ There is an important distinction here. The four-dimensional volume just used be
 
 </details>
 
-### What would constitute a serious objection?
+<h3 id="what-would-constitute-a-serious-objection">What would constitute a serious objection?</h3>
 
 Suppose a reader were to show that one of the degrees of freedom I have discarded is indispensable for the very phenomenon I am trying to describe. This would go straight to the question with which I began.
 
@@ -330,7 +331,7 @@ These are precisely the kinds of difficulties I am interested in identifying.
 
 There is also considerable value in identifying mathematical errors in the particular realizations employed throughout the paper. Their physical significance must be assessed individually. A missing normalization factor, an unnecessarily general theorem, an unjustified physical prescription and a contradiction between fundamental physical assumptions have very different consequences for a research programme.
 
-### A suggested instruction for AI-assisted readings
+<h3 id="a-suggested-instruction-for-ai-assisted-readings">A suggested instruction for AI-assisted readings</h3>
 
 Readers wishing to employ an AI agent to assess the theory may find the following instruction useful.
 
@@ -341,6 +342,40 @@ Readers wishing to employ an AI agent to assess the theory may find the followin
 > Distinguish clearly between an error in a particular mathematical realization, an insufficiently justified physical assumption, an open generalization and an inconsistency affecting the fundamental physical picture.
 >
 > Give the strongest objections that survive this examination. Apply the same critical standard to any proposed resolution, and explain which physical conclusions change.
+
+</details>
+
+```{=html}
+<style>
+#reading-torqg details { background: var(--panel, white); margin: .8rem 0; }
+#reading-torqg details:not([open]) > summary { margin-bottom: 0; }
+#reading-torqg > h3:first-of-type { margin-top: .5rem; }
+@media (max-width: 600px) {
+  #reading-torqg, #reading-torqg details { padding: .85rem .75rem; }
+  #reading-torqg details { margin-inline: -.25rem; }
+}
+</style>
+<script>
+(() => {
+  const note = document.getElementById('reading-torqg');
+  function reveal(hash) {
+    const target = document.getElementById(hash.slice(1));
+    if (!target || !note.contains(target)) return;
+    note.open = true;
+    target.closest('details').open = true;
+  }
+
+  // Open both levels before the browser scrolls, even for a repeated link.
+  document.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href^="#"]');
+    if (link) reveal(link.hash);
+  }, true);
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  reveal(location.hash);
+})();
+</script>
+```
 
 ## 1. The classical problem comes first
 
@@ -728,7 +763,7 @@ Hence the global phase-space noncommutation structure is controlled internally b
 
 This is the intended quantum counterpart of the metric dependence of the classical gravitational Poisson structure.
 
-There is a simple way to see how this same parameter enters the energy of a transition. <a href="#reading-yang-mills" onclick="document.getElementById('reading-yang-mills').open = true">Transport around a rectangle</a> with one side in each sheet. The unit rectangle gives the exchange phase. The infinitesimal rectangle measures the mixed curvature. This is the connection between the algebra above and the Yang–Mills calculation in §3.2 of Foundations.
+There is a simple way to see how this same parameter enters the energy of a transition. [Transport around a rectangle](#reading-yang-mills) with one side in each sheet. The unit rectangle gives the exchange phase. The infinitesimal rectangle measures the mixed curvature. This is the connection between the algebra above and the Yang–Mills calculation in §3.2 of Foundations.
 
 ## 7. At this point, why call any of this physical time?
 
@@ -825,7 +860,7 @@ $$
 \boxed{\tau_\Theta=\Theta,\qquad \tfrac13\leq\Theta\leq\tfrac12.}
 $$
 
-On this branch the smallest first-mode distance at unit contrast is approximately $0.331392$. Requiring the distance to reproduce the parameter of its own algebra gives a minimum of exactly $1/3$. For each admissible $\Theta$ the two contrasts are fixed up to interchange. The <a href="#reading-distance" onclick="document.getElementById('reading-distance').open = true">discussion of the endpoint states</a> explains what freedom remains.
+On this branch the smallest first-mode distance at unit contrast is approximately $0.331392$. Requiring the distance to reproduce the parameter of its own algebra gives a minimum of exactly $1/3$. For each admissible $\Theta$ the two contrasts are fixed up to interchange. The [discussion of the endpoint states](#reading-distance) explains what freedom remains.
 
 ### How far does the classical argument take us? {#quantum-interior}
 
@@ -860,7 +895,7 @@ d^{(2)}(A,B)&=d^{(1)}(B,C)=\tfrac13,\\
 \end{aligned}
 $$
 
-The second line comes from a separate calculation using both temporal generators. Requiring this reading to agree with the sum fixes the remaining contrast, $r_*\simeq0.930876$. The mark $B$ divides the geometric calculation into two pieces. The <a href="#reading-projectors" onclick="document.getElementById('reading-projectors').open = true">probabilistic calculation</a> still involves just one jump from $A$ to $C$.
+The second line comes from a separate calculation using both temporal generators. Requiring this reading to agree with the sum fixes the remaining contrast, $r_*\simeq0.930876$. The mark $B$ divides the geometric calculation into two pieces. The [probabilistic calculation](#reading-projectors) still involves just one jump from $A$ to $C$.
 
 ## 9. What makes this spectral distance a candidate for physical time
 
@@ -1484,7 +1519,7 @@ $$
 \frac14 S_G=(\ell\times t)\times t.
 $$
 
-In the Gaussian, non-accelerated description, this expression comes from the $1+1$-dimensional nc Euclidean Yang–Mills action. With the normalization used here, the <a href="#reading-yang-mills" onclick="document.getElementById('reading-yang-mills').open = true">base integral</a> runs over the spatial length $\ell$. The squared curvature already supplies both powers of $t$. One belongs to the energy density and the other multiplies the energy in the action.
+In the Gaussian, non-accelerated description, this expression comes from the $1+1$-dimensional nc Euclidean Yang–Mills action. With the normalization used here, the [base integral](#reading-yang-mills) runs over the spatial length $\ell$. The squared curvature already supplies both powers of $t$. One belongs to the energy density and the other multiplies the energy in the action.
 
 Thus the quantity conjugate to the Gaussian time $t$ is
 
