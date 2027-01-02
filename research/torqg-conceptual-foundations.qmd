@@ -368,8 +368,10 @@ Readers wishing to employ an AI agent to assess the theory may find the followin
   // Open both levels before the browser scrolls, even for a repeated link.
   document.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const link = event.target.closest('a[href^="#"]');
-    if (link) reveal(link.hash);
+    const link = event.target.closest('a[href]');
+    if (link && link.origin === location.origin && link.pathname === location.pathname && link.search === location.search) {
+      reveal(link.hash);
+    }
   }, true);
   window.addEventListener('hashchange', () => reveal(location.hash));
   reveal(location.hash);
